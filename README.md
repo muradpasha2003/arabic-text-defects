@@ -4,8 +4,9 @@ A log of defects found in Arabic text handling, one file per defect. Every entry
 in a sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report
 with its current state.
 
-Sixteen defects, every one reported upstream. Two are merged. Nothing here is described as fixed until the
-maintainer's own repository says so, and an open pull request is written as open.
+Sixteen defects, every one reported upstream. Two are merged, two were closed as duplicates.
+Nothing here is described as fixed until the maintainer's own repository says so, and an open pull
+request is written as open.
 
 | # | Project | Defect | State |
 | --- | --- | --- | --- |
@@ -23,8 +24,8 @@ maintainer's own repository says so, and an open pull request is written as open
 | [12](12-tathabbut-boundary-test.md) | FekyBaz/Tathabbut | nothing in the suite held the Arabic word boundaries in place | merged 15 Dec 2026, test-only |
 | [13](13-mybott-arabic-normalization.md) | 1Dmar/Mybott | a blocked Arabic word passes by changing one character | open pull request |
 | [14](14-open-tarteel-provider-switches.md) | adelpro/open-tarteel | provider switches in the filters sheet could drift from Settings | open pull request |
-| [15](15-fonttools-svg-path-tokenizer.md) | fonttools/fonttools | the SVG path tokenizer splits valid numbers and rejects newlines between arc flags | open pull request |
-| [16](16-fonttools-ufo-filename-iterables.md) | fonttools/fonttools | the UFO filename helpers consume the iterable they are checking against | open pull request |
+| [15](15-fonttools-svg-path-tokenizer.md) | fonttools/fonttools | the SVG path tokenizer splits valid numbers and rejects newlines between arc flags | closed as a duplicate 15 Dec 2026 |
+| [16](16-fonttools-ufo-filename-iterables.md) | fonttools/fonttools | the UFO filename helpers consume the iterable they are checking against | closed 15 Dec 2026, maintainer ruled the code correct |
 
 ## How to read an entry
 
