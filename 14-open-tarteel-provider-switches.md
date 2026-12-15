@@ -1,9 +1,9 @@
 # 14 — open-tarteel: provider switches in the filters sheet could drift from Settings
 
 **Project** adelpro/open-tarteel  
-**State** open pull request
+**State** closed as a duplicate on 15 Dec 2026
 
-- [Pull request 123](https://github.com/adelpro/open-tarteel/pull/123) — open, refs issue 118
+- [Pull request 123](https://github.com/adelpro/open-tarteel/pull/123) — closed on 15 Dec 2026 as a duplicate of [#121](https://github.com/adelpro/open-tarteel/pull/121), open, which already adds the Providers group for issue 118
 
 ## Symptom
 
@@ -33,6 +33,13 @@ list both render, which is also what keeps the MP3Quran v4 flag hiding that prov
 Eight new tests, 635 to 643 passing. They cover a provider with no reciters loaded, turning one on
 and off, the last one staying on, and Clear all leaving the providers alone.
 
+## Outcome
+
+Closed by us on 15 Dec 2026. [#121](https://github.com/adelpro/open-tarteel/pull/121) already adds
+the Providers group for issue 118 and is open, so a second pull request for the same control would
+have split the review. The drift it describes is real and is what #121 removes; nothing about the
+finding changed.
+
 ---
 
 ## بالعربي
@@ -43,4 +50,4 @@ and off, the last one staying on, and Clear all leaving the providers alone.
 
 **الإصلاح** جروب المزوّدين في شيت الفلاتر بقى بيكتب نفس القيمة، والاتنين بينادوا هيلبر واحد للقاعدة. `PROVIDER_SOURCES` هي القائمة المرتّبة الوحيدة اللي الاتنين بيرندروا منها، ودي كمان اللي بتخلي فلاج MP3Quran v4 يخفي المزوّد في المكانين.
 
-**الحالة** مفتوح (PR ١٢٣). ٨ تستات جديدة، ٦٣٥ لـ٦٤٣ ناجحة.
+**الحالة** اتقفل كـduplicate في ١٥ ديسمبر (PR ١٢٣)، لأن PR ١٢١ مفتوح وبيضيف نفس الـProviders group للـissue ١١٨. ٨ تستات جديدة كانت في الباتش، ٦٣٥ لـ٦٤٣ ناجحة.
