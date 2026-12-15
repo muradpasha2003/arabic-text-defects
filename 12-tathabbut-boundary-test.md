@@ -1,9 +1,9 @@
 # 12 — Tathabbut: nothing in the suite held the Arabic word boundaries in place
 
 **Project** FekyBaz/Tathabbut  
-**State** open pull request, test-only
+**State** merged 15 Dec 2026, test-only
 
-- [Pull request 14](https://github.com/FekyBaz/Tathabbut/pull/14) — open
+- [Pull request 14](https://github.com/FekyBaz/Tathabbut/pull/14) — merged 15 Dec 2026
 
 ## Symptom
 
@@ -38,4 +38,4 @@ Same root as entry 09: \b is ASCII-only in JavaScript, and the fallback pattern 
 
 **الإصلاح** تغيير تستات بس بيثبّت الخاصية: كلبش، المكلبش، كلبشة، كلابش، خوليو، classic، pass، assassin، oxymoron، idiotic تفضل زي ما هي، والكلمة لوحدها لسه بتتمسك.
 
-**الحالة** مفتوح (PR ١٤)، تستات بس.
+**الحالة** مدمج ١٥ ديسمبر ٢٠٢٦ (PR ١٤)، تستات بس.
