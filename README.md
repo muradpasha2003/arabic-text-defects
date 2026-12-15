@@ -4,7 +4,7 @@ A log of defects found in Arabic text handling, one file per defect. Every entry
 in a sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report
 with its current state.
 
-Sixteen defects, every one reported upstream. Two are merged, two were closed as duplicates.
+Sixteen defects, every one reported upstream. Two are merged, four were closed as duplicates.
 Nothing here is described as fixed until the maintainer's own repository says so, and an open pull
 request is written as open.
 
@@ -19,11 +19,11 @@ request is written as open.
 | [07](07-python-arabic-reshaper-skipped-candidate.md) | mpcabd/python-arabic-reshaper | a ligature that starts inside a skipped candidate is never tried | open pull request |
 | [08](08-adhan-js-dhuhr-asr-collapse.md) | batoulapps/adhan-js | minute adjustments can collapse dhuhr and asr into the same minute | open pull request |
 | [09](09-luxcod1-arabic-word-boundaries.md) | yasseralayub-cloud/luxcod1 | ASCII word boundaries never match Arabic, so the profanity filter is a substring matcher | open pull request |
-| [10](10-nextjs-non-latin1-route-segments.md) | vercel/next.js | a route segment outside Latin-1 takes the whole build down | open pull request |
+| [10](10-nextjs-non-latin1-route-segments.md) | vercel/next.js | a route segment outside Latin-1 takes the whole build down | closed as a duplicate 15 Dec 2026 |
 | [11](11-pipx-manual-page-owned-by-another-environment.md) | pypa/pipx | a manual page is reported available while its link belongs to another environment | open pull request, maintainer committed a corrected version on the branch |
 | [12](12-tathabbut-boundary-test.md) | FekyBaz/Tathabbut | nothing in the suite held the Arabic word boundaries in place | merged 15 Dec 2026, test-only |
 | [13](13-mybott-arabic-normalization.md) | 1Dmar/Mybott | a blocked Arabic word passes by changing one character | open pull request |
-| [14](14-open-tarteel-provider-switches.md) | adelpro/open-tarteel | provider switches in the filters sheet could drift from Settings | open pull request |
+| [14](14-open-tarteel-provider-switches.md) | adelpro/open-tarteel | provider switches in the filters sheet could drift from Settings | closed as a duplicate 15 Dec 2026 |
 | [15](15-fonttools-svg-path-tokenizer.md) | fonttools/fonttools | the SVG path tokenizer splits valid numbers and rejects newlines between arc flags | closed as a duplicate 15 Dec 2026 |
 | [16](16-fonttools-ufo-filename-iterables.md) | fonttools/fonttools | the UFO filename helpers consume the iterable they are checking against | closed 15 Dec 2026, maintainer ruled the code correct |
 
