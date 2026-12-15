@@ -1,0 +1,39 @@
+# 03 — arabic-persian-reshaper: a mark between lam and alef is dropped and the alef is drawn twice
+
+**Project** soimy/arabic-persian-reshaper v1.0.1  
+**State** open
+
+- [Issue 12](https://github.com/soimy/arabic-persian-reshaper/issues/12) — open
+
+## Symptom
+
+The lam-alef ligature forms correctly, but the fatha between the two letters disappears and a separate final alef is emitted beside the ligature.
+
+## Smallest failing case
+
+```js
+// لَا  (lam + fatha + alef)
+ArabicShaper.convertArabic('\u0644\u064E\u0627');
+// got:      FEFB FE8E
+// expected: FEFB 064E
+```
+
+## Root cause
+
+The mark is transparent for joining (type T), so it does not block the ligature, but the code that emits the ligature then treats the alef as a separate letter as well.
+
+## Fix
+
+Emit the marks that sat between the pair after the ligature, and consume the alef with it.
+
+---
+
+## بالعربي
+
+**العَرَض** الليجامنت بتتكوّن صح، لكن الفتحة اللي بين اللام والألف بتضيع، وألف زيادة بتطلع جنب الليجامنت.
+
+**السبب** الحركة شفافة في الوصل (نوع T) فمش بتمنع الليجامنت، لكن الكود بيرمي الليجامنت وبيعامل الألف كأنها حرف لوحده كمان.
+
+**الإصلاح** الحركات اللي كانت بين الحرفين تتطبع بعد الليجامنت، والألف تتاكل معاه.
+
+**الحالة** مفتوح.

@@ -1,0 +1,43 @@
+# 02 — arabic-persian-reshaper: ZWJ does not join
+
+**Project** soimy/arabic-persian-reshaper v1.0.1  
+**State** open
+
+- [Issue 12](https://github.com/soimy/arabic-persian-reshaper/issues/12) — open
+
+## Symptom
+
+U+200D ZERO WIDTH JOINER is join-causing, but a joiner between two letters leaves both in their isolated forms.
+
+## Smallest failing case
+
+```js
+// ب + ZWJ + ب
+ArabicShaper.convertArabic('\u0628\u200D\u0628');
+// got:      FE8F 200D FE8F   (both behs isolated)
+// expected: FE91 200D FE90   (initial, final)
+```
+
+## Root cause
+
+The joining table carries Arabic-range code points only, so a format character with joining type C is treated as a non-joiner.
+
+## Fix
+
+A join-causing format character needs its own table entry, so the letters either side take their joined forms and the ZWJ itself stays in the output.
+
+## Notes
+
+A trailing ZWJ behaves the same way: 0628 200D comes back FE8F 200D instead of FE91 200D.
+
+---
+
+## بالعربي
+
+**العَرَض** الـZWJ (U+200D) المفروض بيوصّل الحروف، لكن الحرفين على جنبيه بيفضلوا منفصلين.
+
+**السبب** جدول الوصل فيه نطاق العربي بس، فحرف فورمات نوعه C بيتعامل كأنه مش موصّل.
+
+**الإصلاح** الـZWJ يبقى ليه مدخل في الجدول، والحروف حواليه تاخد أشكالها المتصلة وهو يفضل في المخرجات.
+
+**الحالة** مفتوح.
