@@ -4,7 +4,8 @@ A log of defects found in Arabic text handling, one file per defect. Every entry
 in a sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report
 with its current state.
 
-Sixteen defects, every one reported upstream. Two are merged, four were closed as duplicates.
+Sixteen defects, every one reported upstream. Two are merged, three were closed as duplicates,
+and one was closed after the maintainer ruled the code correct.
 Nothing here is described as fixed until the maintainer's own repository says so, and an open pull
 request is written as open.
 
