@@ -31,10 +31,10 @@ code{background:#f0f1f2;padding:.1em .35em;border-radius:3px;font-size:.92em}
 <h1>Arabic text defects</h1>
 <p class="lede">A log of defects found in Arabic text handling. Each entry has the symptom in a
 sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report with
-its current state. Sixteen defects, every one reported upstream; two are merged.</p>
+its current state. Sixteen defects, every one reported upstream: two merged, two closed as duplicates.</p>
 <p class="ar">سجل بعيوب اتلاقت في معالجة النصوص العربية. كل عيب فيه العَرَض في جملة، وأصغر حالة حد
 يقدر يشغّلها، والسبب، والإصلاح، ولينك البلاغ upstream وحالته دلوقتي. ستاشر عيب، كلهم مبلَّغ
-عنهم upstream، واتنين مدمجين.</p>
+عنهم upstream: اتنين مدمجين، واتنين اتقفلوا كـduplicates.</p>
 
 <table>
 <thead><tr><th>#</th><th>Project</th><th>Defect</th><th>State</th></tr></thead>
@@ -53,8 +53,8 @@ its current state. Sixteen defects, every one reported upstream; two are merged.
 <tr><td class="n">12</td><td>FekyBaz/Tathabbut</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/12-tathabbut-boundary-test.md">nothing in the suite held the Arabic word boundaries in place</a></td><td class="s">merged 15 Dec 2026, test-only</td></tr>
 <tr><td class="n">13</td><td>1Dmar/Mybott</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/13-mybott-arabic-normalization.md">a blocked Arabic word passes by changing one character</a></td><td class="s">open pull request</td></tr>
 <tr><td class="n">14</td><td>adelpro/open-tarteel</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/14-open-tarteel-provider-switches.md">provider switches in the filters sheet could drift from Settings</a></td><td class="s">open pull request</td></tr>
-<tr><td class="n">15</td><td>fonttools/fonttools</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/15-fonttools-svg-path-tokenizer.md">the SVG path tokenizer splits valid numbers and rejects newlines between arc flags</a></td><td class="s">open pull request</td></tr>
-<tr><td class="n">16</td><td>fonttools/fonttools</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/16-fonttools-ufo-filename-iterables.md">the UFO filename helpers consume the iterable they are checking against</a></td><td class="s">open pull request</td></tr>
+<tr><td class="n">15</td><td>fonttools/fonttools</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/15-fonttools-svg-path-tokenizer.md">the SVG path tokenizer splits valid numbers and rejects newlines between arc flags</a></td><td class="s">closed as a duplicate 15 Dec 2026</td></tr>
+<tr><td class="n">16</td><td>fonttools/fonttools</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/16-fonttools-ufo-filename-iterables.md">the UFO filename helpers consume the iterable they are checking against</a></td><td class="s">closed 15 Dec 2026, maintainer ruled the code correct</td></tr>
 </tbody>
 </table>
 
