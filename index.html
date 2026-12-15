@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arabic text defects — a log</title>
+<style>
+:root{--ink:#14161a;--muted:#5b636e;--line:#e3e6ea;--bg:#fbfbfa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:860px;margin:0 auto;padding:56px 24px 80px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .4rem}
+.lede{font-size:1.05rem;color:var(--muted);margin:0 0 2rem;max-width:62ch}
+p.ar{direction:rtl;text-align:right;font-size:1rem;color:var(--muted);margin:0 0 2rem;max-width:62ch}
+table{width:100%;border-collapse:collapse;margin:1.5rem 0 2rem}
+th,td{text-align:left;padding:.7rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td.n{width:2.4rem;color:var(--muted);font-variant-numeric:tabular-nums}
+td.s{width:11rem;color:var(--muted);font-size:.9rem}
+a{color:#0b57d0;text-decoration:none}
+a:hover{text-decoration:underline}
+h2{font-size:1.1rem;margin:2.5rem 0 .6rem}
+ul{padding-left:1.2rem}
+li{margin:.35rem 0}
+footer{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+code{background:#f0f1f2;padding:.1em .35em;border-radius:3px;font-size:.92em}
+</style>
+</head>
+<body>
+<main>
+<h1>Arabic text defects</h1>
+<p class="lede">A log of defects found in Arabic text handling. Each entry has the symptom in a
+sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report with
+its current state. Fifteen defects, every one reported upstream; one is merged.</p>
+<p class="ar">سجل بعيوب اتلاقت في معالجة النصوص العربية. كل عيب فيه العَرَض في جملة، وأصغر حالة حد
+يقدر يشغّلها، والسبب، والإصلاح، ولينك البلاغ upstream وحالته دلوقتي. تسعة منهم مبلَّغ عنهم
+upstream، وواحد مدمج.</p>
+
+<table>
+<thead><tr><th>#</th><th>Project</th><th>Defect</th><th>State</th></tr></thead>
+<tbody>
+<tr><td class="n">01</td><td>soimy/arabic-persian-reshaper v1.0.1</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/01-arabic-persian-reshaper-alef-maksura.md">alef maksura maps to a Uighur ligature code point</a></td><td class="s">fixed, merged 14 Dec 2026</td></tr>
+<tr><td class="n">02</td><td>soimy/arabic-persian-reshaper v1.0.1</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/02-arabic-persian-reshaper-zwj.md">ZWJ does not join</a></td><td class="s">open</td></tr>
+<tr><td class="n">03</td><td>soimy/arabic-persian-reshaper v1.0.1</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/03-arabic-persian-reshaper-lam-alef-mark.md">a mark between lam and alef is dropped and the alef is drawn twice</a></td><td class="s">open</td></tr>
+<tr><td class="n">04</td><td>lvgl/lvgl, master after #11074, LV_USE_ARABIC_PERSIAN_CHARS=1</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/04-lvgl-hamza-isolated-form.md">U+0621 HAMZA never gets its isolated presentation form</a></td><td class="s">open</td></tr>
+<tr><td class="n">05</td><td>louy/Javascript-Arabic-Reshaper</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/05-javascript-arabic-reshaper-zwj.md">ZWJ is not join-causing</a></td><td class="s">open</td></tr>
+<tr><td class="n">06</td><td>mpcabd/python-arabic-reshaper</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/06-python-arabic-reshaper-keyerror.md">KeyError when every ligature is disabled individually</a></td><td class="s">open pull request</td></tr>
+<tr><td class="n">07</td><td>mpcabd/python-arabic-reshaper</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/07-python-arabic-reshaper-skipped-candidate.md">a ligature that starts inside a skipped candidate is never tried</a></td><td class="s">open pull request</td></tr>
+<tr><td class="n">08</td><td>batoulapps/adhan-js</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/08-adhan-js-dhuhr-asr-collapse.md">minute adjustments can collapse dhuhr and asr into the same minute</a></td><td class="s">open pull request</td></tr>
+<tr><td class="n">09</td><td>yasseralayub-cloud/luxcod1</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/09-luxcod1-arabic-word-boundaries.md">ASCII word boundaries never match Arabic, so the profanity filter is a substring matcher</a></td><td class="s">open pull request</td></tr>
+<tr><td class="n">10</td><td>vercel/next.js</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/10-nextjs-non-latin1-route-segments.md">a route segment outside Latin-1 takes the whole build down</a></td><td class="s">open pull request</td></tr>
+<tr><td class="n">11</td><td>pypa/pipx</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/11-pipx-manual-page-owned-by-another-environment.md">a manual page is reported available while its link belongs to another environment</a></td><td class="s">open pull request, maintainer committed a corrected version on the branch</td></tr>
+<tr><td class="n">12</td><td>FekyBaz/Tathabbut</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/12-tathabbut-boundary-test.md">nothing in the suite held the Arabic word boundaries in place</a></td><td class="s">open pull request, test-only</td></tr>
+<tr><td class="n">13</td><td>1Dmar/Mybott</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/13-mybott-arabic-normalization.md">a blocked Arabic word passes by changing one character</a></td><td class="s">open pull request</td></tr>
+<tr><td class="n">14</td><td>adelpro/open-tarteel</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/14-open-tarteel-provider-switches.md">provider switches in the filters sheet could drift from Settings</a></td><td class="s">open pull request</td></tr>
+<tr><td class="n">15</td><td>fonttools/fonttools</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/15-fonttools-svg-path-tokenizer.md">the SVG path tokenizer splits valid numbers and rejects newlines between arc flags</a></td><td class="s">open pull request</td></tr>
+</tbody>
+</table>
+
+<h2>How to read an entry</h2>
+<ul>
+<li>The failing cases are self-contained: paste one into <code>node</code>, <code>python3</code>
+or a <code>next build</code> and you get the output shown.</li>
+<li>Expected values come from <code>UnicodeData.txt</code> and <code>DerivedJoiningType.txt</code>,
+not from another implementation.</li>
+<li>An open pull request is written as open. Nothing is called fixed until the maintainer's own
+repository says so.</li>
+</ul>
+
+<h2>How these were found</h2>
+<p class="lede">Two methods, and the honest result of both. Differential probing of mature cores
+across harfbuzz, fontTools and Babel found nothing: three bounded negatives. Taking a defect
+somebody had already reported and left unfixed, and reproducing it, found a real one in under an
+hour. That is why this is a list of reproduced defects rather than a list of suspicions.</p>
+
+<h2>Checked, and clean</h2>
+<ul>
+<li><strong>validator.js</strong> — Arabic-Indic digits in its numeric validators: checked, no
+defect found.</li>
+<li><strong>MicroPython</strong> — surrogate-pair handling: a real defect, but already claimed by
+an open pull request, so it is not in this log.</li>
+</ul>
+
+<h2>Scope</h2>
+<p class="lede">These are defects in the presentation-forms approach: joining, the U+FE70..U+FEFF
+block, the mandatory lam-alef ligature, and one line of bidi. They do not apply to a stack that
+shapes with HarfBuzz. Passing the vectors is not a claim of correctness: bracket pairing (UAX #9
+rule N0) is outside them.</p>
+
+<footer>Text and code blocks MIT. The Unicode data files are Unicode's.</footer>
+</main>
+</body>
+</html>
