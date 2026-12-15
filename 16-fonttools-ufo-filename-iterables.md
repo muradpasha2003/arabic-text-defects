@@ -1,10 +1,10 @@
 # 16 — fontTools: the UFO filename helpers consume the iterable they are checking against
 
 **Project** fonttools/fonttools  
-**State** open pull request
+**State** closed on 15 Dec 2026, not planned: the maintainer ruled the annotation wrong, not the code
 
-- [Issue 4303](https://github.com/fonttools/fonttools/issues/4303) — open since 14 Oct 2026, reported by xiehuanyi, no pull request attached
-- [Pull request 4540](https://github.com/fonttools/fonttools/pull/4540) — open, awaiting review
+- [Issue 4303](https://github.com/fonttools/fonttools/issues/4303) — closed on 15 Dec 2026 as not planned, on the same ruling
+- [Pull request 4540](https://github.com/fonttools/fonttools/pull/4540) — closed by justvanrossum on 15 Dec 2026
 
 ## Symptom
 
@@ -44,6 +44,19 @@ xfailed. The `handleClash2` case only breaks with the existing names in a partic
 test is set up that way rather than left passing either way. Same repository as entry 15, a second
 issue from the same reporter that had no pull request attached.
 
+## Outcome
+
+Closed by the maintainer, justvanrossum, on 15 Dec 2026, and the issue with it, as not planned. His
+ruling, which is worth recording: the `existing` argument does not have to be an iterable, only
+something that supports `__contains__`, so the `Iterable[str]` annotation was the thing that was
+wrong, and the code was not. Another contributor's
+[#4488](https://github.com/fonttools/fonttools/pull/4488), open since 3 Dec, did the identical
+materialisation fix and was closed at the same time.
+
+What stands: the annotation and the code disagree, and the test in the pull request was built on
+the annotation. What does not stand: a defect in `ufoLib`. This entry stays in the log as a closed
+one, because a log that only keeps its wins is worth less than one that records a wrong call.
+
 ---
 
 ## بالعربي
@@ -54,4 +67,4 @@ issue from the same reporter that had no pull request attached.
 
 **الإصلاح** تحويل `existing` لـset مرة واحدة قبل أول اختبار، في التلات فانكشنز. ٣ سطور في filenames.py و٣٨ سطر تستات.
 
-**الحالة** مفتوح (PR ٤٥٤٠)، مستني ريفيو، جنب #٤٥٣٩ في نفس الريبو. الـissue ٤٣٠٣ مفتوحة من ١٤ أكتوبر من غير PR.
+**الحالة** اتقفل في ١٥ ديسمبر (PR ٤٥٤٠) كـnot planned. حكم الـmaintainer: الباراميتر مش لازم يكون iterable، كفاية إنه يدعم __contains__، يعني الغلط في الأنوتيشن مش في الكود. والـissue ٤٣٠٣ اتقفلت بنفس السبب.
