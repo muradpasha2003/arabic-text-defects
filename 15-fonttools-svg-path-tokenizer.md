@@ -1,10 +1,10 @@
 # 15 — fontTools: the SVG path tokenizer splits valid numbers and rejects newlines between arc flags
 
 **Project** fonttools/fonttools  
-**State** open pull request
+**State** closed as a duplicate on 15 Dec 2026; the issue it addresses is still open
 
-- [Issue 4301](https://github.com/fonttools/fonttools/issues/4301) — open since 14 Oct 2026, reported by xiehuanyi, no pull request attached
-- [Pull request 4539](https://github.com/fonttools/fonttools/pull/4539) — open
+- [Issue 4301](https://github.com/fonttools/fonttools/issues/4301) — open since 14 Oct 2026, reported by xiehuanyi, no pull request attached to it
+- [Pull request 4539](https://github.com/fonttools/fonttools/pull/4539) — closed on 15 Dec 2026 as a duplicate of [#4491](https://github.com/fonttools/fonttools/pull/4491) and [#4483](https://github.com/fonttools/fonttools/pull/4483), both open
 
 ## Symptom
 
@@ -48,6 +48,19 @@ class. Eight lines changed in `Lib/fontTools/svgLib/path/parser.py`, 89 lines of
 The new tests fail on main with ten failures and pass with the patch. Full suite: 7433 passed, 236
 skipped, 2 xfailed. The issue had been open for two months with no pull request attached.
 
+## Outcome
+
+Closed by us on 15 Dec 2026, a few hours after it was opened. Two other pull requests already do
+this work: [#4491](https://github.com/fonttools/fonttools/pull/4491), which tokenises path numbers
+per the SVG grammar, opened 4 Dec, and
+[#4483](https://github.com/fonttools/fonttools/pull/4483), which accepts all SVG whitespace between
+arc arguments, opened 2 Dec. Both are open. Filing over them would have split the maintainers'
+attention across three patches for one defect, so the pull request was withdrawn and left in the
+record rather than deleted.
+
+Issue #4301 stays open, because the defect is real and unfixed on main: the two open pull requests
+are the ones that fix it.
+
 ---
 
 ## بالعربي
@@ -58,4 +71,4 @@ skipped, 2 xfailed. The issue had been open for two months with no pull request 
 
 **الإصلاح** سطرين ريجيكس: إنتاج الرقم من الجرامر نفسه، وإضافة \r و\n لمجموعة الفواصل. ٨ سطور في parser.py و٨٩ سطر تستات.
 
-**الحالة** مفتوح (PR ٤٥٣٩)، والـissue ٤٣٠١ مفتوحة من ١٤ أكتوبر من غير PR.
+**الحالة** اتقفل كـduplicate في ١٥ ديسمبر (PR ٤٥٣٩)، لأن PR ٤٤٩١ و٤٤٨٣ بيعملوا نفس الإصلاح ولسه مفتوحين. الـissue ٤٣٠١ لسه مفتوحة لأن العيب موجود فعلًا على main.
