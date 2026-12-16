@@ -44,6 +44,22 @@ advance and draw a full letter's worth of ink.
 - None of the font's 107 GSUB lookups references `uni06DF`, `uni06E3` or `uni06EB`, so no
   contextual rule substitutes a correct mark either. Every renderer draws what the cmap says.
 
+## How other fonts handle the same three code points
+
+The correct treatment is not a matter of taste: three independent fonts in the same class give
+these three code points zero advance and classify them as marks.
+
+| font | version | U+06DF | U+06E3 | U+06EB | GDEF class |
+| --- | --- | --- | --- | --- | --- |
+| KFGQPC HAFS Uthmanic Script (`UthmanicHafs1Ver18.ttf`) | 0.18 | **1442** | **1442** | **1442** | **1, base** |
+| Amiri Quran | 1.003 | 0 | 0 | 0 | 3, mark |
+| Scheherazade New | 4.500 | 0 | 0 | 0 | 3, mark |
+| Noto Naskh Arabic | 2.021 | 0 | 0 | 0 | 3, mark |
+
+So this is not a gap in the Unicode data or a hard problem in the script: it is one file behaving
+differently from the fonts that solve it. A Quran app can check its own font the same way in a few
+lines of fontTools, and that check is what tells you whether you have this problem.
+
 ## Fix
 
 There is no fix here to propose, only a report: the three code points need to map to real marks, or
@@ -76,6 +92,8 @@ direct link), so the fault is proved against `UthmanicHafs1Ver18.ttf` and named 
 **أصغر حالة** `U+06DF` لوحده في `<span>` بحجم ١٦٠px والخط متحمّل: في Chrome العرض ١١٣px والحبر ١٠٦×٩٨، بينما `U+06E0` و`U+06E1` في نفس الخط عرضهم صفر وحبرهم ٣٢×٣١.
 
 **السبب** الـcmap بيربط التلاتة بـcomposite مكوّنه الوحيد `uni0600` (ARABIC NUMBER SIGN) اللي عرضه ١٤٤٢، والـGDEF مصنّفهم class 1 (base) مش mark، فمفيش محرك بيصفّر العرض؛ ومفيش ولا lookup من ١٠٧ في الـGSUB بيلمسهم، فمفيش قاعدة سياقية بتبدّلهم بشكل صح.
+
+**مقارنة بالفونتات التانية** التلات كودبوينتس دول عندهم صفر advance ومصنّفين mark في تلات خطوط مستقلة: Amiri Quran 1.003، Scheherazade New 4.500، Noto Naskh Arabic 2.021. الملف بتاعنا (إصدار 0.18) هو الشاذ الوحيد. يعني دي مش ثغرة في بيانات يونيكود ولا مشكلة صعبة في الكتابة، دي ملف واحد بيتصرف غير الباقي.
 
 **الحالة** متعمول إعادة إنتاج، ومش مبلَّغ عنه: الخط ملوش issue tracker، والملف بينشره صاحبه.
 
