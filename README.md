@@ -4,29 +4,31 @@ A log of defects found in Arabic text handling, one file per defect. Every entry
 in a sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report
 with its current state.
 
-Sixteen defects, every one reported upstream. Two are merged, three were closed as duplicates,
-and one was closed after the maintainer ruled the code correct.
-Nothing here is described as fixed until the maintainer's own repository says so, and an open pull
-request is written as open.
+Seventeen defects, sixteen of them reported upstream. Three are merged, three were closed as
+duplicates, one was closed after the maintainer ruled the code correct, four were withdrawn on
+16 December, and five are still open. The seventeenth is a font file tested directly and not filed
+anywhere. Nothing here is described as fixed until the maintainer's own repository says so, and an
+open pull request is written as open.
 
 | # | Project | Defect | State |
 | --- | --- | --- | --- |
-| [01](01-arabic-persian-reshaper-alef-maksura.md) | soimy/arabic-persian-reshaper v1.0.1 | alef maksura maps to a Uighur ligature code point | fixed, merged 14 Dec 2026 |
-| [02](02-arabic-persian-reshaper-zwj.md) | soimy/arabic-persian-reshaper v1.0.1 | ZWJ does not join | open |
-| [03](03-arabic-persian-reshaper-lam-alef-mark.md) | soimy/arabic-persian-reshaper v1.0.1 | a mark between lam and alef is dropped and the alef is drawn twice | open |
-| [04](04-lvgl-hamza-isolated-form.md) | lvgl/lvgl, master after #11074, LV_USE_ARABIC_PERSIAN_CHARS=1 | U+0621 HAMZA never gets its isolated presentation form | open |
-| [05](05-javascript-arabic-reshaper-zwj.md) | louy/Javascript-Arabic-Reshaper | ZWJ is not join-causing | open |
-| [06](06-python-arabic-reshaper-keyerror.md) | mpcabd/python-arabic-reshaper | KeyError when every ligature is disabled individually | open pull request |
-| [07](07-python-arabic-reshaper-skipped-candidate.md) | mpcabd/python-arabic-reshaper | a ligature that starts inside a skipped candidate is never tried | open pull request |
-| [08](08-adhan-js-dhuhr-asr-collapse.md) | batoulapps/adhan-js | minute adjustments can collapse dhuhr and asr into the same minute | open pull request |
-| [09](09-luxcod1-arabic-word-boundaries.md) | yasseralayub-cloud/luxcod1 | ASCII word boundaries never match Arabic, so the profanity filter is a substring matcher | open pull request |
+| [01](2-01-arabic-persian-reshaper-alef-maksura.md) | soimy/arabic-persian-reshaper v1.0.1 | alef maksura maps to a Uighur ligature code point | fixed, merged 14 Dec 2026 |
+| [02](3-02-arabic-persian-reshaper-zwj.md) | soimy/arabic-persian-reshaper v1.0.1 | ZWJ does not join | open |
+| [03](4-03-arabic-persian-reshaper-lam-alef-mark.md) | soimy/arabic-persian-reshaper v1.0.1 | a mark between lam and alef is dropped and the alef is drawn twice | open |
+| [04](5-04-lvgl-hamza-isolated-form.md) | lvgl/lvgl, master after #11074, LV_USE_ARABIC_PERSIAN_CHARS=1 | U+0621 HAMZA never gets its isolated presentation form | open |
+| [05](6-05-javascript-arabic-reshaper-zwj.md) | louy/Javascript-Arabic-Reshaper | ZWJ is not join-causing | open |
+| [06](7-06-python-arabic-reshaper-keyerror.md) | mpcabd/python-arabic-reshaper | KeyError when every ligature is disabled individually | withdrawn 16 Dec 2026 |
+| [07](8-07-python-arabic-reshaper-skipped-candidate.md) | mpcabd/python-arabic-reshaper | a ligature that starts inside a skipped candidate is never tried | withdrawn 16 Dec 2026 |
+| [08](9-08-adhan-js-dhuhr-asr-collapse.md) | batoulapps/adhan-js | minute adjustments can collapse dhuhr and asr into the same minute | fixed, merged 16 Dec 2026 |
+| [09](09-luxcod1-arabic-word-boundaries.md) | yasseralayub-cloud/luxcod1 | ASCII word boundaries never match Arabic, so the profanity filter is a substring matcher | withdrawn 16 Dec 2026 |
 | [10](10-nextjs-non-latin1-route-segments.md) | vercel/next.js | a route segment outside Latin-1 takes the whole build down | closed as a duplicate 15 Dec 2026 |
 | [11](11-pipx-manual-page-owned-by-another-environment.md) | pypa/pipx | a manual page is reported available while its link belongs to another environment | open pull request, maintainer committed a corrected version on the branch |
 | [12](12-tathabbut-boundary-test.md) | FekyBaz/Tathabbut | nothing in the suite held the Arabic word boundaries in place | merged 15 Dec 2026, test-only |
-| [13](13-mybott-arabic-normalization.md) | 1Dmar/Mybott | a blocked Arabic word passes by changing one character | open pull request |
+| [13](13-mybott-arabic-normalization.md) | 1Dmar/Mybott | a blocked Arabic word passes by changing one character | withdrawn 16 Dec 2026 |
 | [14](14-open-tarteel-provider-switches.md) | adelpro/open-tarteel | provider switches in the filters sheet could drift from Settings | closed as a duplicate 15 Dec 2026 |
 | [15](15-fonttools-svg-path-tokenizer.md) | fonttools/fonttools | the SVG path tokenizer splits valid numbers and rejects newlines between arc flags | closed as a duplicate 15 Dec 2026 |
 | [16](16-fonttools-ufo-filename-iterables.md) | fonttools/fonttools | the UFO filename helpers consume the iterable they are checking against | closed 15 Dec 2026, maintainer ruled the code correct |
+| [17](17-kfgqpc-hafs-uthmanic-marks-at-letter-size.md) | KFGQPC HAFS Uthmanic Script (UthmanicHafs1Ver18.ttf) | three Quranic marks draw at letter size and advance the line | reproduced, not filed |
 
 ## How to read an entry
 
