@@ -1,9 +1,9 @@
 # 09 — luxcod1: ASCII word boundaries never match Arabic, so the profanity filter is a substring matcher
 
 **Project** yasseralayub-cloud/luxcod1  
-**State** open pull request
+**State** withdrawn 16 Dec 2026
 
-- [Pull request 1](https://github.com/yasseralayub-cloud/luxcod1/pull/1) — open
+- [Pull request 1](https://github.com/yasseralayub-cloud/luxcod1/pull/1) — closed 16 Dec 2026, not merged: we withdrew it ourselves
 
 ## Symptom
 
@@ -45,4 +45,4 @@ The trade-off is measured in the pull request rather than asserted: 11 to 16 of 
 
 **الإصلاح** هيلبر واحد للتلات مواضع: باوندريز واعية باليونيكود بـ(?<!\p{L}) و(?!\p{L})، مع صيغ أل والتعريف والبادئات.
 
-**الحالة** مفتوح. المقايضة مقاسة في الـPR: ١١ لـ١٦ صح من ١٩، مع خسارة تلات اكتشافات بالاسم.
+**الحالة** اترجع ١٦ ديسمبر، من غير دمج، بس إحنا اللي قفلناه. المقايضة كانت مقاسة في الـPR: ١١ لـ١٦ صح من ١٩، مع خسارة تلات اكتشافات بالاسم.

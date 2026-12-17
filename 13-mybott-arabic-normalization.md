@@ -1,9 +1,9 @@
 # 13 — Mybott: a blocked Arabic word passes by changing one character
 
 **Project** 1Dmar/Mybott  
-**State** open pull request
+**State** withdrawn 16 Dec 2026
 
-- [Pull request 4](https://github.com/1Dmar/Mybott/pull/4) — open, branch `fix/arabic-normalization`
+- [Pull request 4](https://github.com/1Dmar/Mybott/pull/4) — closed 16 Dec 2026, not merged: we withdrew it ourselves, branch `fix/arabic-normalization`
 
 ## Symptom
 
@@ -57,4 +57,4 @@ Four of the six new tests fail on main and all six pass after the change. The re
 
 **الإصلاح** خطوة `normalizeArabic` بتشيل الحركات والتطويل وعلامات صفر العرض وتوحّد أشكال الحروف، وبتتطبق على الرسالة وعلى الكلمة في القائمة قبل المقارنة. مش بتشيل أي حرف من الرسالة، فبتوسّع الكشف لكلمات موجودة في القائمة أصلاً.
 
-**الحالة** مفتوح (PR ٤).
+**الحالة** اترجع (PR ٤) ١٦ ديسمبر، من غير دمج، بس إحنا اللي قفلناه.
