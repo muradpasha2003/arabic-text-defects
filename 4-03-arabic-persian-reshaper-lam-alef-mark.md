@@ -1,9 +1,10 @@
 # 03 — arabic-persian-reshaper: a mark between lam and alef is dropped and the alef is drawn twice
 
 **Project** soimy/arabic-persian-reshaper v1.0.1  
-**State** open
+**State** fixed, merged 17 Dec 2026 via PR 14, merge commit 0631a3ec
 
 - [Issue 12](https://github.com/soimy/arabic-persian-reshaper/issues/12) — open
+- [Pull request 14](https://github.com/soimy/arabic-persian-reshaper/pull/14) — merged 17 Dec 2026, merge commit `0631a3ec`
 
 ## Symptom
 
@@ -36,4 +37,4 @@ Emit the marks that sat between the pair after the ligature, and consume the ale
 
 **الإصلاح** الحركات اللي كانت بين الحرفين تتطبع بعد الليجامنت، والألف تتاكل معاه.
 
-**الحالة** مفتوح.
+**الحالة** اتصلّح واتدمج ١٧ ديسمبر عبر PR ١٤ (merge commit 0631a3ec).

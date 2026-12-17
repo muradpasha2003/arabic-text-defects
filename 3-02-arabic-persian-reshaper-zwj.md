@@ -1,9 +1,10 @@
 # 02 — arabic-persian-reshaper: ZWJ does not join
 
 **Project** soimy/arabic-persian-reshaper v1.0.1  
-**State** open
+**State** fixed, merged 17 Dec 2026 via PR 14, merge commit 0631a3ec
 
 - [Issue 12](https://github.com/soimy/arabic-persian-reshaper/issues/12) — open
+- [Pull request 14](https://github.com/soimy/arabic-persian-reshaper/pull/14) — merged 17 Dec 2026, merge commit `0631a3ec`
 
 ## Symptom
 
@@ -40,4 +41,4 @@ A trailing ZWJ behaves the same way: 0628 200D comes back FE8F 200D instead of F
 
 **الإصلاح** الـZWJ يبقى ليه مدخل في الجدول، والحروف حواليه تاخد أشكالها المتصلة وهو يفضل في المخرجات.
 
-**الحالة** مفتوح.
+**الحالة** اتصلّح واتدمج ١٧ ديسمبر عبر PR ١٤ (merge commit 0631a3ec).

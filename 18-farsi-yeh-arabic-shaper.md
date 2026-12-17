@@ -1,10 +1,10 @@
 # 18 — arabic-persian-reshaper: Farsi yeh comes out as a Farsi yeh that is not the final form
 
 **Project** soimy/arabic-persian-reshaper v1.0.1
-**State** open pull request
+**State** fixed, merged 17 Dec 2026 via PR 14, merge commit 0631a3ec
 
 - [Issue 12](https://github.com/soimy/arabic-persian-reshaper/issues/12) — open, records the defect
-- [Pull request 14](https://github.com/soimy/arabic-persian-reshaper/pull/14) — open, commits `35f5282` and `6e351b1`
+- [Pull request 14](https://github.com/soimy/arabic-persian-reshaper/pull/14) — merged 17 Dec 2026, commits `35f5282`, `6e351b1`, `b7830d4`, `4b658be`, `b20d17d`
 
 ## Symptom
 
@@ -57,4 +57,4 @@ Arabic one; only a Persian reader sees that the letter is the wrong letter.
 
 **الإصلاح** سطر واحد في الجدول، في PR ١٤ (كوميتات `35f5282` و`6e351b1`).
 
-**الحالة** مفتوح (PR ١٤)، والبلاغ في issue ١٢.
+**الحالة** اتصلّح واتدمج ١٧ ديسمبر عبر PR ١٤ (merge commit 0631a3ec)، والبلاغ في issue ١٢.
