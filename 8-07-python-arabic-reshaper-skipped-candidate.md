@@ -1,9 +1,9 @@
 # 07 — python-arabic-reshaper: a ligature that starts inside a skipped candidate is never tried
 
 **Project** mpcabd/python-arabic-reshaper  
-**State** open pull request
+**State** withdrawn 16 Dec 2026
 
-- [Pull request 110](https://github.com/mpcabd/python-arabic-reshaper/pull/110) — open
+- [Pull request 110](https://github.com/mpcabd/python-arabic-reshaper/pull/110) — closed 16 Dec 2026, not merged: we withdrew it ourselves
 
 ## Symptom
 
@@ -43,4 +43,4 @@ Replace the finditer loop with a position-by-position scan using pattern.match(t
 
 **الإصلاح** بدل finditer، مسح موضع موضع بـpattern.match(text, position): المرشح اللي مش قابل للاستخدام يتقدم حرف واحد، واللي بيتطبق يتقدم مداه.
 
-**الحالة** مفتوح (PR ١١٠). ٩٠ من ٨٤٠٠ كلمة اتفحصت بتختلف بالطريقة دي.
+**الحالة** اترجع ١٦ ديسمبر (PR ١١٠)، من غير دمج. ٩٠ من ٨٤٠٠ كلمة اتفحصت بتختلف بالطريقة دي.

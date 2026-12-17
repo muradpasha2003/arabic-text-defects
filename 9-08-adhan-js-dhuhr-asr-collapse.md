@@ -1,9 +1,10 @@
 # 08 — adhan-js: minute adjustments can collapse dhuhr and asr into the same minute
 
 **Project** batoulapps/adhan-js  
-**State** open pull request
+**State** merged 16 Dec 2026, as pull request 251
 
-- [Pull request 248](https://github.com/batoulapps/adhan-js/pull/248) — open, maintainer gave a design direction on 13 Dec
+- [Pull request 248](https://github.com/batoulapps/adhan-js/pull/248) — closed 15 Dec 2026, not merged: #250 removed the file it patched, so the guard was ported to 251
+- [Pull request 251](https://github.com/batoulapps/adhan-js/pull/251) — merged 16 Dec 2026
 
 ## Symptom
 
@@ -46,4 +47,4 @@ Walking every day of December at 66.5N with that method, five days come back val
 
 **الإصلاح** التعديلات والتقريب يتعملوا الأول، وبعدين الشرط الحالي يشتغل على القيم النهائية.
 
-**الحالة** مفتوح. المشرف كتب اتجاه التصميم في ١٣ ديسمبر وإعادة الشغل مستنية عليه.
+**الحالة** مدمج ١٦ ديسمبر عبر PR ٢٥١. الـPR الأصلي (٢٤٨) اتقفل ١٥ ديسمبر لأن ٢٥٠ شال الملف اللي كان بيعدّله، فالشغل اتنقل لـ٢٥١.

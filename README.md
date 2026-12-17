@@ -4,10 +4,7 @@ A log of defects found in Arabic text handling, one file per defect. Every entry
 in a sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report
 with its current state.
 
-Seventeen defects, sixteen of them reported upstream. Three are merged, three were closed as
-duplicates, one was closed after the maintainer ruled the code correct, four were withdrawn on
-16 December, and five are still open. The seventeenth is a font file tested directly and not filed
-anywhere. Nothing here is described as fixed until the maintainer's own repository says so, and an
+18 defects. 17 were reported upstream: 3 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 6 still open. The font-file entry was reproduced directly and is not filed anywhere. Nothing here is described as fixed until the maintainer's own repository says so, and an
 open pull request is written as open.
 
 | # | Project | Defect | State |
@@ -19,7 +16,7 @@ open pull request is written as open.
 | [05](6-05-javascript-arabic-reshaper-zwj.md) | louy/Javascript-Arabic-Reshaper | ZWJ is not join-causing | open |
 | [06](7-06-python-arabic-reshaper-keyerror.md) | mpcabd/python-arabic-reshaper | KeyError when every ligature is disabled individually | withdrawn 16 Dec 2026 |
 | [07](8-07-python-arabic-reshaper-skipped-candidate.md) | mpcabd/python-arabic-reshaper | a ligature that starts inside a skipped candidate is never tried | withdrawn 16 Dec 2026 |
-| [08](9-08-adhan-js-dhuhr-asr-collapse.md) | batoulapps/adhan-js | minute adjustments can collapse dhuhr and asr into the same minute | fixed, merged 16 Dec 2026 |
+| [08](9-08-adhan-js-dhuhr-asr-collapse.md) | batoulapps/adhan-js | minute adjustments can collapse dhuhr and asr into the same minute | merged 16 Dec 2026 via 251 |
 | [09](09-luxcod1-arabic-word-boundaries.md) | yasseralayub-cloud/luxcod1 | ASCII word boundaries never match Arabic, so the profanity filter is a substring matcher | withdrawn 16 Dec 2026 |
 | [10](10-nextjs-non-latin1-route-segments.md) | vercel/next.js | a route segment outside Latin-1 takes the whole build down | closed as a duplicate 15 Dec 2026 |
 | [11](11-pipx-manual-page-owned-by-another-environment.md) | pypa/pipx | a manual page is reported available while its link belongs to another environment | open pull request, maintainer committed a corrected version on the branch |
@@ -29,6 +26,7 @@ open pull request is written as open.
 | [15](15-fonttools-svg-path-tokenizer.md) | fonttools/fonttools | the SVG path tokenizer splits valid numbers and rejects newlines between arc flags | closed as a duplicate 15 Dec 2026 |
 | [16](16-fonttools-ufo-filename-iterables.md) | fonttools/fonttools | the UFO filename helpers consume the iterable they are checking against | closed 15 Dec 2026, maintainer ruled the code correct |
 | [17](17-kfgqpc-hafs-uthmanic-marks-at-letter-size.md) | KFGQPC HAFS Uthmanic Script (UthmanicHafs1Ver18.ttf) | three Quranic marks draw at letter size and advance the line | reproduced, not filed |
+| [18](18-farsi-yeh-arabic-shaper.md) | soimy/arabic-persian-reshaper v1.0.1 | Farsi yeh is shaped to the Arabic yeh final form | open pull request |
 
 ## How to read an entry
 

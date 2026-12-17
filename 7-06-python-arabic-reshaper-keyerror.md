@@ -1,9 +1,9 @@
 # 06 — python-arabic-reshaper: KeyError when every ligature is disabled individually
 
 **Project** mpcabd/python-arabic-reshaper  
-**State** open pull request
+**State** withdrawn 16 Dec 2026
 
-- [Pull request 109](https://github.com/mpcabd/python-arabic-reshaper/pull/109) — open
+- [Pull request 109](https://github.com/mpcabd/python-arabic-reshaper/pull/109) — closed 16 Dec 2026, not merged: we withdrew it ourselves
 
 ## Symptom
 
@@ -42,4 +42,4 @@ Reachable from the library's own API: config_for_true_type_font() enables a liga
 
 **الإصلاح** حماية الباترن الفاضي عشان مفيش محاولة مطابقة أصلاً.
 
-**الحالة** مفتوح (PR ١٠٩).
+**الحالة** اترجع ١٦ ديسمبر (PR ١٠٩)، من غير دمج.
