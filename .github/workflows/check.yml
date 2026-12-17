@@ -1,0 +1,15 @@
+name: check the log
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  index-entries-and-counts-agree:
+    name: index, entries and counts agree
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run check.py
+        run: python3 check.py

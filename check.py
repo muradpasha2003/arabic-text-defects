@@ -58,7 +58,9 @@ def main():
         if row['slug'] != e['file']:
             problems.append(f"entry {e['num']}: index links {row['slug']}, file is {e['file']}")
         if classify(row['state']) != e['kind']:
-            problems.append(f"entry {e['num']}: index says {row['state']!r} ({classify(row['state'])}), file says {e['state']!r} ({e['kind']})")
+            problems.append(f"entry {e['num']} ({e['file']}): the index row says {row['state']!r}, which reads as {classify(row['state'])}, "
+                            f"but the entry's own State line says {e['state']!r}, which reads as {e['kind']}. "
+                            f"Open both and make them say what the pull request or issue actually is.")
     for num in idx:
         if num not in {e['num'] for e in es}:
             problems.append(f"index row {num} has no entry file")
@@ -75,6 +77,12 @@ def main():
         if not pat.search(s):
             problems.append(f"{f}: count sentence not found")
             continue
+        current = pat.search(s).group(0)
+        if current.strip() != en.strip():
+            problems.append(f"{f}: the count sentence does not match the entries.\n"
+                            f"      in the file: {current.strip()[:160]}\n"
+                            f"      from the entries: {en.strip()[:160]}\n"
+                            f"      fix with: python3 check.py --write")
         if '--write' in sys.argv:
             s = pat.sub(en, s, count=1)
             s = re.sub(r'[^<>]*?عيب\. [^<>]*?في أي مكان\.', ar, s, count=1)
