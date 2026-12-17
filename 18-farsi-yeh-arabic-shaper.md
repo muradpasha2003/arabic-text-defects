@@ -45,6 +45,11 @@ mapping: entries 01, 02 and 03 are the same class in the same repository. This o
 where the wrong answer is not obviously wrong, because `FEF0` is a valid yeh final form, just the
 Arabic one; only a Persian reader sees that the letter is the wrong letter.
 
+## Release
+
+The fix is on `main`. npm still serves 1.0.1, published in January 2020, so anyone installing the
+package today still gets the old output until the maintainer cuts a release.
+
 ---
 
 ## بالعربي
@@ -58,3 +63,5 @@ Arabic one; only a Persian reader sees that the letter is the wrong letter.
 **الإصلاح** سطر واحد في الجدول، في PR ١٤ (كوميتات `35f5282` و`6e351b1`).
 
 **الحالة** اتصلّح واتدمج ١٧ ديسمبر عبر PR ١٤ (merge commit 0631a3ec)، والبلاغ في issue ١٢.
+
+**الإصدار** الإصلاح على `main` بس. npm لسه بيقدّم 1.0.1 (من يناير ٢٠٢٠)، فأي حد بيثبّت الباكدج النهاردة لسه بياخد السلوك القديم لحد ما المشرف ينزّل إصدار جديد.

@@ -31,6 +31,11 @@ A join-causing format character needs its own table entry, so the letters either
 
 A trailing ZWJ behaves the same way: 0628 200D comes back FE8F 200D instead of FE91 200D.
 
+## Release
+
+The fix is on `main`. npm still serves 1.0.1, published in January 2020, so anyone installing the
+package today still gets the old output until the maintainer cuts a release.
+
 ---
 
 ## بالعربي
@@ -42,3 +47,5 @@ A trailing ZWJ behaves the same way: 0628 200D comes back FE8F 200D instead of F
 **الإصلاح** الـZWJ يبقى ليه مدخل في الجدول، والحروف حواليه تاخد أشكالها المتصلة وهو يفضل في المخرجات.
 
 **الحالة** اتصلّح واتدمج ١٧ ديسمبر عبر PR ١٤ (merge commit 0631a3ec).
+
+**الإصدار** الإصلاح على `main` بس. npm لسه بيقدّم 1.0.1 (من يناير ٢٠٢٠)، فأي حد بيثبّت الباكدج النهاردة لسه بياخد السلوك القديم لحد ما المشرف ينزّل إصدار جديد.

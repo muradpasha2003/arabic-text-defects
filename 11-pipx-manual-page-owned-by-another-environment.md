@@ -35,6 +35,8 @@ Compare exposed paths rather than inodes, and take only the first link target: u
 
 The maintainer took the patch, rewrote the test and corrected the first-hop mistake on the branch, then merged it as PR 2765 on 17 Dec 2026 (merge commit c1f07087). The version that landed is better than the one proposed, and it landed: earlier drafts of this entry called the rewrite "a stronger outcome than a merge", which was true only while the pull request was open. The uninstall side is still open.
 
+Released in pipx 1.21.7 on 17 Dec 2026: `src/pipx/commands/common.py` at that tag carries the same `_summary_source_matches` code as `main`, so the published release has the fix.
+
 ---
 
 ## بالعربي
@@ -46,3 +48,5 @@ The maintainer took the patch, rewrote the test and corrected the first-hop mist
 **الإصلاح** المقارنة بالمسارات لا بالـinode، وأول هدف لينك بس: في uv ملف البيئة بيلينك على الكاش، فحل الطرفين هيرجع same-file تاني.
 
 **الحالة** اتصلّح واتدمج ١٧ ديسمبر عبر PR ٢٧٦٥ (merge commit c1f07087). المشرف أخد الباتش وأعاد كتابة التست وصحح غلطة أول لينك قبل الدمج، فاللي دخل أحسن من اللي اتقترح. النسخة القديمة من المدخل كانت بتقول إن التصحيح «أقوى من merge»، وده كان صح وقت ما الـPR كان مفتوح بس.
+
+**الإصدار** نزل في pipx 1.21.7 يوم ١٧ ديسمبر ٢٠٢٦: ملف `common.py` في التاج ده فيه نفس الكود اللي على `main`، يعني الإصدار المنشور فيه التصحيح.

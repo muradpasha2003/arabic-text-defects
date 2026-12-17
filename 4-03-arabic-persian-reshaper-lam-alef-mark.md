@@ -27,6 +27,11 @@ The mark is transparent for joining (type T), so it does not block the ligature,
 
 Emit the marks that sat between the pair after the ligature, and consume the alef with it.
 
+## Release
+
+The fix is on `main`. npm still serves 1.0.1, published in January 2020, so anyone installing the
+package today still gets the old output until the maintainer cuts a release.
+
 ---
 
 ## بالعربي
@@ -38,3 +43,5 @@ Emit the marks that sat between the pair after the ligature, and consume the ale
 **الإصلاح** الحركات اللي كانت بين الحرفين تتطبع بعد الليجامنت، والألف تتاكل معاه.
 
 **الحالة** اتصلّح واتدمج ١٧ ديسمبر عبر PR ١٤ (merge commit 0631a3ec).
+
+**الإصدار** الإصلاح على `main` بس. npm لسه بيقدّم 1.0.1 (من يناير ٢٠٢٠)، فأي حد بيثبّت الباكدج النهاردة لسه بياخد السلوك القديم لحد ما المشرف ينزّل إصدار جديد.

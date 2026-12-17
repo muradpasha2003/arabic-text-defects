@@ -48,6 +48,11 @@ of one repository and one review.
 The value this defect was first described with, `FEFB 200D`, is the ligature followed by a joiner;
 the code did not produce that. The measurement above is what the package actually returns.
 
+## Release
+
+The fix is on `main`. npm still serves 1.0.1, published in January 2020, so anyone installing the
+package today still gets the old output until the maintainer cuts a release.
+
 ---
 
 ## بالعربي
@@ -61,3 +66,5 @@ the code did not produce that. The measurement above is what the package actuall
 **الإصلاح** الفرع بقى يفحص العلم قبل ما ياخد الليجاتشر، في الجدولين العربي والفارسي، مع تستات للحالتين. تلات كوميتات في PR ١٤، واتدمج ١٧ ديسمبر (`0631a3ec`).
 
 **الحالة** اتصلّح واتدمج ١٧ ديسمبر عبر PR ١٤.
+
+**الإصدار** الإصلاح على `main` بس. npm لسه بيقدّم 1.0.1 (من يناير ٢٠٢٠)، فأي حد بيثبّت الباكدج النهاردة لسه بياخد السلوك القديم لحد ما المشرف ينزّل إصدار جديد.
