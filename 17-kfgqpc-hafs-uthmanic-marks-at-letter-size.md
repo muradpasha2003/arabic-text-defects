@@ -52,6 +52,7 @@ these three code points zero advance and classify them as marks.
 | font | version | U+06DF | U+06E3 | U+06EB | GDEF class |
 | --- | --- | --- | --- | --- | --- |
 | KFGQPC HAFS Uthmanic Script (`UthmanicHafs1Ver18.ttf`) | 0.18 | **1442** | **1442** | **1442** | **1, base** |
+| KFGQPC HAFS Uthmanic Script (`UthmanicHafs_v22.ttf`) | 2.2 | **1442** | **1442** | **1442** | **1, base** |
 | Amiri Quran | 1.003 | 0 | 0 | 0 | 3, mark |
 | Scheherazade New | 4.500 | 0 | 0 | 0 | 3, mark |
 | Noto Naskh Arabic | 2.021 | 0 | 0 | 0 | 3, mark |
@@ -79,9 +80,15 @@ file's cmap, or places the marks another way. The comparison is below.
 
 ![Quran 2:5 on quran.com, enlarged](assets/uthmanic-verse-qurancom.png)
 
-It is also not a claim about `uthmanic_hafs_v22.ttf`, the file the original complaint mentioned.
-That file could not be obtained (three candidate URLs return 404 and the publisher's page has no
-direct link), so the fault is proved against `UthmanicHafs1Ver18.ttf` and named that way.
+The same fault is in `uthmanic_hafs_v22.ttf`, the file the original complaint mentioned: internal
+name `kfgqpc_hafs_uthmanic_script`, version 2.2, the three code points at 1442 with GDEF class 1,
+and none of its 138 GSUB lookups referencing them. Rendered, `U+06DF` from that file is the same
+large dashed disc. It was obtained from a third-party repository
+([seyf4040/QuranToPNG](https://github.com/seyf4040/QuranToPNG)), because the path it used to live at
+on quran.com's front end now returns 404; the name table identifies it as the publisher's version
+2.2, not a repackaging we can otherwise vouch for.
+
+![U+06DF from the v22 file, and U+06E0 beside it](assets/uthmanic-v22-mark.png)
 
 ---
 
@@ -97,4 +104,4 @@ direct link), so the fault is proved against `UthmanicHafs1Ver18.ttf` and named 
 
 **الحالة** متعمول إعادة إنتاج، ومش مبلَّغ عنه: الخط ملوش issue tracker، والملف بينشره صاحبه.
 
-**اللي المدخل ده ما بيقولوش** مفيش حاجة عن صفحة quran.com نفسها — نفس الآية على موقعهم بتظهر صح، يعني عرض المصحف عندهم مش بيرسم النص من خلال الـcmap بتاع الملف ده. وكمان مفيش حاجة عن `uthmanic_hafs_v22.ttf`، الملف اللي الشكوى الأصلية ذكرته: ما اتلقيش، فالعيب متثبت على `UthmanicHafs1Ver18.ttf` ومكتوب باسمه.
+**اللي المدخل ده ما بيقولوش** مفيش حاجة عن صفحة quran.com نفسها — نفس الآية على موقعهم بتظهر صح، يعني عرض المصحف عندهم مش بيرسم النص من خلال الـcmap بتاع الملف ده. ونفس العيب موجود في `uthmanic_hafs_v22.ttf` اللي الشكوى الأصلية ذكرته: الاسم الداخلي `kfgqpc_hafs_uthmanic_script` إصدار 2.2، والتلات كودبوينتس بـ1442 وGDEF class 1، ومفيش ولا lookup من 138 في الـGSUB بيلمسهم. والملف اتجاب من ريبو تالت (seyf4040/QuranToPNG) لأن المسار اللي كان فيه على quran.com بقى 404.
