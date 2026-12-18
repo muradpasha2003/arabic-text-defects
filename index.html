@@ -32,7 +32,7 @@ code{background:#f0f1f2;padding:.1em .35em;border-radius:3px;font-size:.92em}
 <h1>Arabic text defects</h1>
 <p class="lede">A log of defects found in Arabic text handling. Each entry has the symptom in a
 sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report with
-its current state. 19 defects. 18 were reported upstream: 8 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 2 still open. The font-file entry was reproduced directly and is not filed anywhere.</p>
+its current state. 20 defects. 18 were reported upstream: 8 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 2 still open. Entries not filed upstream were reproduced directly in the code.</p>
 <p class="ar">19 عيب. 18 منهم مبلَّغ عنهم upstream: 8 مدمجين، و3 اتقفلوا كتكرار، و1 اتقفل بعد ما المشرف حكم إن الكود صح، و4 اترجعوا ١٦ ديسمبر، و2 لسه مفتوحين. وملف الخط اتعمله إعادة إنتاج مباشرة ومش مبلَّغ عنه في أي مكان.</p>
 
 <table>
@@ -57,6 +57,7 @@ its current state. 19 defects. 18 were reported upstream: 8 merged, 3 closed as 
 <tr><td class="n">17</td><td>KFGQPC HAFS Uthmanic Script (UthmanicHafs1Ver18.ttf)</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/17-kfgqpc-hafs-uthmanic-marks-at-letter-size.md">three Quranic marks draw at letter size and advance the line</a></td><td class="s">reproduced, not filed</td></tr>
 <tr><td class="n">18</td><td>soimy/arabic-persian-reshaper v1.0.1</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/18-farsi-yeh-arabic-shaper.md">Farsi yeh is shaped to the Arabic yeh final form</a></td><td class="s">fixed, merged 17 Dec 2026 via PR 14</td></tr>
 <tr><td class="n">19</td><td>soimy/arabic-persian-reshaper v1.0.1</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/19-lam-zwj-alef-ligature.md">a ZWJ between lam and alef falls through the ligature branch</a></td><td class="s">fixed, merged 17 Dec 2026 via PR 14</td></tr>
+<tr><td class="n">20</td><td>FekyBaz/Tathabbut, backend/src/tathabbut_api/classifier.py</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/20-tathabbut-api-reads-a-different-text.md">the API allows the phrase the extension hides, because it reads a different text</a></td><td class="s">reproduced, fix proposed in PR 24; not filed upstream</td></tr>
 </tbody>
 </table>
 

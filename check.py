@@ -45,7 +45,7 @@ def sentences(c, total):
     en = (f"{total} defects. {upstream} were reported upstream: {c['merged']} merged, "
           f"{c['duplicate']} closed as duplicates, {c['ruled']} closed with the maintainer ruling the code correct, "
           f"{c['withdrawn']} withdrawn on 16 December, and {c['open']} still open. "
-          f"The font-file entry was reproduced directly and is not filed anywhere.")
+          f"Entries not filed upstream were reproduced directly in the code.")
     return en
 
 def main():
@@ -69,11 +69,11 @@ def main():
     ar = (f"{total} عيب. {total - c['not_filed']} منهم مبلَّغ عنهم upstream: "
           f"{c['merged']} مدمجين، و{c['duplicate']} اتقفلوا كتكرار، و{c['ruled']} اتقفل بعد ما المشرف حكم إن الكود صح، "
           f"و{c['withdrawn']} اترجعوا ١٦ ديسمبر، و{c['open']} لسه مفتوحين. "
-          f"وملف الخط اتعمله إعادة إنتاج مباشرة ومش مبلَّغ عنه في أي مكان.")
+          f"والمدخلات اللي مش مبلَّغ عنها upstream اتعملها إعادة إنتاج مباشرة في الكود.")
     for f in ('index.html', 'README.md'):
         p = os.path.join(ROOT, f)
         s = open(p, encoding='utf-8').read()
-        pat = re.compile(r'\w+ defects(\.\s+\w+ were reported upstream:|, \w+ of them reported upstream\.).*?(not filed\s+anywhere\.|not filed anywhere\.)', re.S)
+        pat = re.compile(r'\w+ defects(\.\s+\w+ were reported upstream:|, \w+ of them reported upstream\.).*?(not filed anywhere\.|reproduced directly in the code\.)', re.S)
         if not pat.search(s):
             problems.append(f"{f}: count sentence not found")
             continue
@@ -85,7 +85,7 @@ def main():
                             f"      fix with: python3 check.py --write")
         if '--write' in sys.argv:
             s = pat.sub(en, s, count=1)
-            s = re.sub(r'[^<>]*?عيب\. [^<>]*?في أي مكان\.', ar, s, count=1)
+            s = re.sub(r'[^<>]*?عيب\. [^<>]*?في الكود\.', ar, s, count=1)
             open(p,'w',encoding='utf-8').write(s)
 
     print(f"entries: {total} | merged {c['merged']} duplicates {c['duplicate']} ruled {c['ruled']} withdrawn {c['withdrawn']} open {c['open']} not-filed {c['not_filed']}")
