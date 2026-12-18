@@ -1,9 +1,9 @@
 # 20 — Tathabbut API: the server reads a different text than the extension
 
 **Project** FekyBaz/Tathabbut, `backend/src/tathabbut_api/classifier.py`
-**State** reproduced, fix proposed in PR 24; not filed upstream
+**State** fixed, merged 18 Dec 2026 via PR 24, merge commit ae72c2b
 
-- [Pull request 24](https://github.com/FekyBaz/Tathabbut/pull/24) — open, from the `muradpasha2003` fork, commit `037f28c`
+- [Pull request 24](https://github.com/FekyBaz/Tathabbut/pull/24) — merged 18 Dec 2026, from the `muradpasha2003` fork, commit `037f28c`
 
 ## Symptom
 
@@ -47,7 +47,7 @@ a way of writing the same phrase that the local engine hides and the API let thr
 
 ## Fix
 
-[pull request 24](https://github.com/FekyBaz/Tathabbut/pull/24): the Arabic patterns use
+[pull request 24](https://github.com/FekyBaz/Tathabbut/pull/24), merged 18 Dec 2026 as `ae72c2b`: the Arabic patterns use
 `(?<![^\W\d_])` and `(?![^\W\d_])`, and `_normalize_for_rules` follows
 `normalizeForRules` step for step, including the same resegmentation DP and vocabulary.
 
@@ -73,4 +73,4 @@ this fix. The pull request names that difference instead of hiding it.
 
 **الإصلاح** في PR ٢٤: الحدود بقت lookaround على الحروف، والتطبيع بقى بيمشي خطوة بخطوة زي المحرك المحلي بنفس الـDP ونفس القاموس. قبل: 13 failed و41 passed. بعد: 54 passed. والإكستنشن ما اتلمسش: 780 تست passed.
 
-**الحالة** متعمول إعادة إنتاج، والإصلاح مقترح في PR ٢٤. لسه مفتوح — مش هيتكتب «اتصلّح» قبل ما المشرف يدمج.
+**الحالة** اتصلّح واتدمج ١٨ ديسمبر عبر PR ٢٤ (merge commit ae72c2b).
