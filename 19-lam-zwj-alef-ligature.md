@@ -50,8 +50,9 @@ the code did not produce that. The measurement above is what the package actuall
 
 ## Release
 
-The fix is on `main`. npm still serves 1.0.1, published in January 2020, so anyone installing the
-package today still gets the old output until the maintainer cuts a release.
+The fix is on `main` and in `arabic-persian-reshaper` 1.1.0, published to npm on 18 December 2026.
+Anyone installing the package now gets the corrected output; 1.0.1, published in January 2020, was
+the last release before it.
 
 ---
 
@@ -65,6 +66,6 @@ package today still gets the old output until the maintainer cuts a release.
 
 **الإصلاح** الفرع بقى يفحص العلم قبل ما ياخد الليجاتشر، في الجدولين العربي والفارسي، مع تستات للحالتين. تلات كوميتات في PR ١٤، واتدمج ١٧ ديسمبر (`0631a3ec`).
 
-**الحالة** اتصلّح واتدمج ١٧ ديسمبر عبر PR ١٤.
+**الحالة** اتصلّح واتدمج ١٧ ديسمبر عبر PR ١٤، واتنشر في 1.1.0 يوم ١٨ ديسمبر ٢٠٢٦.
 
 **الإصدار** الإصلاح على `main` بس. npm لسه بيقدّم 1.0.1 (من يناير ٢٠٢٠)، فأي حد بيثبّت الباكدج النهاردة لسه بياخد السلوك القديم لحد ما المشرف ينزّل إصدار جديد.
