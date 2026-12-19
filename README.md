@@ -4,7 +4,7 @@ A log of defects found in Arabic text handling, one file per defect. Every entry
 in a sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report
 with its current state.
 
-20 defects. 19 were reported upstream: 9 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 2 still open. Entries not filed upstream were reproduced directly in the code. Nothing here is described as fixed until the maintainer's own repository says so, and an
+21 defects. 20 were reported upstream: 10 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 2 still open. Entries not filed upstream were reproduced directly in the code. Nothing here is described as fixed until the maintainer's own repository says so, and an
 open pull request is written as open.
 
 | # | Project | Defect | State |
@@ -29,6 +29,7 @@ open pull request is written as open.
 | [18](18-farsi-yeh-arabic-shaper.md) | soimy/arabic-persian-reshaper v1.0.1 | Farsi yeh is shaped to the Arabic yeh final form | fixed, merged 17 Dec 2026 via PR 14 |
 | [19](19-lam-zwj-alef-ligature.md) | soimy/arabic-persian-reshaper v1.0.1 | a ZWJ between lam and alef falls through the ligature branch | fixed, merged 17 Dec 2026 via PR 14 |
 | [20](20-tathabbut-api-reads-a-different-text.md) | FekyBaz/Tathabbut, `backend/src/tathabbut_api/classifier.py` | the API allows the phrase the extension hides, because it reads a different text | fixed, merged 18 Dec 2026 via PR 24 |
+| [21](21-tathabbut-congratulation-hidden.md) | FekyBaz/Tathabbut, `extension/src/policy.ts` | congratulating someone is hidden as severe profanity | fixed, merged 18 Dec 2026 via PR 25 |
 
 ## How to read an entry
 

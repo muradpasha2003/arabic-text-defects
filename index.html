@@ -32,8 +32,8 @@ code{background:#f0f1f2;padding:.1em .35em;border-radius:3px;font-size:.92em}
 <h1>Arabic text defects</h1>
 <p class="lede">A log of defects found in Arabic text handling. Each entry has the symptom in a
 sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report with
-its current state. 20 defects. 19 were reported upstream: 9 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 2 still open. Entries not filed upstream were reproduced directly in the code.</p>
-<p class="ar">20 عيب. 19 منهم مبلَّغ عنهم upstream: 9 مدمجين، و3 اتقفلوا كتكرار، و1 اتقفل بعد ما المشرف حكم إن الكود صح، و4 اترجعوا ١٦ ديسمبر، و2 لسه مفتوحين. والمدخلات اللي مش مبلَّغ عنها upstream اتعملها إعادة إنتاج مباشرة في الكود.</p>
+its current state. 21 defects. 20 were reported upstream: 10 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 2 still open. Entries not filed upstream were reproduced directly in the code.</p>
+<p class="ar">21 عيب. 20 منهم مبلَّغ عنهم upstream: 10 مدمجين، و3 اتقفلوا كتكرار، و1 اتقفل بعد ما المشرف حكم إن الكود صح، و4 اترجعوا ١٦ ديسمبر، و2 لسه مفتوحين. والمدخلات اللي مش مبلَّغ عنها upstream اتعملها إعادة إنتاج مباشرة في الكود.</p>
 
 <table>
 <thead><tr><th>#</th><th>Project</th><th>Defect</th><th>State</th></tr></thead>
@@ -58,6 +58,7 @@ its current state. 20 defects. 19 were reported upstream: 9 merged, 3 closed as 
 <tr><td class="n">18</td><td>soimy/arabic-persian-reshaper v1.0.1</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/18-farsi-yeh-arabic-shaper.md">Farsi yeh is shaped to the Arabic yeh final form</a></td><td class="s">fixed, merged 17 Dec 2026 via PR 14</td></tr>
 <tr><td class="n">19</td><td>soimy/arabic-persian-reshaper v1.0.1</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/19-lam-zwj-alef-ligature.md">a ZWJ between lam and alef falls through the ligature branch</a></td><td class="s">fixed, merged 17 Dec 2026 via PR 14</td></tr>
 <tr><td class="n">20</td><td>FekyBaz/Tathabbut, backend/src/tathabbut_api/classifier.py</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/20-tathabbut-api-reads-a-different-text.md">the API allows the phrase the extension hides, because it reads a different text</a></td><td class="s">fixed, merged 18 Dec 2026 via PR 24</td></tr>
+<tr><td class="n">21</td><td>FekyBaz/Tathabbut, extension/src/policy.ts</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/21-tathabbut-congratulation-hidden.md">congratulating someone is hidden as severe profanity</a></td><td class="s">fixed, merged 18 Dec 2026 via PR 25</td></tr>
 </tbody>
 </table>
 
