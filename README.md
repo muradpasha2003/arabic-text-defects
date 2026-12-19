@@ -10,8 +10,8 @@ open pull request is written as open.
 | # | Project | Defect | State |
 | --- | --- | --- | --- |
 | [01](2-01-arabic-persian-reshaper-alef-maksura.md) | soimy/arabic-persian-reshaper v1.0.1 | alef maksura maps to a Uighur ligature code point | fixed, merged 14 Dec 2026 |
-| [02](3-02-arabic-persian-reshaper-zwj.md) | soimy/arabic-persian-reshaper v1.0.1 | ZWJ does not join | fixed, merged 17 Dec 2026 via PR 14 |
-| [03](4-03-arabic-persian-reshaper-lam-alef-mark.md) | soimy/arabic-persian-reshaper v1.0.1 | a mark between lam and alef is dropped and the alef is drawn twice | fixed, merged 17 Dec 2026 via PR 14 |
+| [02](3-02-arabic-persian-reshaper-zwj.md) | soimy/arabic-persian-reshaper v1.0.1 | ZWJ does not join | fixed, merged 17 Dec 2026 via PR 14, released in 1.1.0 on 18 Dec 2026 |
+| [03](4-03-arabic-persian-reshaper-lam-alef-mark.md) | soimy/arabic-persian-reshaper v1.0.1 | a mark between lam and alef is dropped and the alef is drawn twice | fixed, merged 17 Dec 2026 via PR 14, released in 1.1.0 on 18 Dec 2026 |
 | [04](5-04-lvgl-hamza-isolated-form.md) | lvgl/lvgl, master after #11074, LV_USE_ARABIC_PERSIAN_CHARS=1 | U+0621 HAMZA never gets its isolated presentation form | open |
 | [05](6-05-javascript-arabic-reshaper-zwj.md) | louy/Javascript-Arabic-Reshaper | ZWJ is not join-causing | open |
 | [06](7-06-python-arabic-reshaper-keyerror.md) | mpcabd/python-arabic-reshaper | KeyError when every ligature is disabled individually | withdrawn 16 Dec 2026 |
@@ -26,8 +26,8 @@ open pull request is written as open.
 | [15](15-fonttools-svg-path-tokenizer.md) | fonttools/fonttools | the SVG path tokenizer splits valid numbers and rejects newlines between arc flags | closed as a duplicate 15 Dec 2026 |
 | [16](16-fonttools-ufo-filename-iterables.md) | fonttools/fonttools | the UFO filename helpers consume the iterable they are checking against | closed 15 Dec 2026, maintainer ruled the code correct |
 | [17](17-kfgqpc-hafs-uthmanic-marks-at-letter-size.md) | KFGQPC HAFS Uthmanic Script (UthmanicHafs1Ver18.ttf) | three Quranic marks draw at letter size and advance the line | reproduced, not filed |
-| [18](18-farsi-yeh-arabic-shaper.md) | soimy/arabic-persian-reshaper v1.0.1 | Farsi yeh is shaped to the Arabic yeh final form | fixed, merged 17 Dec 2026 via PR 14 |
-| [19](19-lam-zwj-alef-ligature.md) | soimy/arabic-persian-reshaper v1.0.1 | a ZWJ between lam and alef falls through the ligature branch | fixed, merged 17 Dec 2026 via PR 14 |
+| [18](18-farsi-yeh-arabic-shaper.md) | soimy/arabic-persian-reshaper v1.0.1 | Farsi yeh is shaped to the Arabic yeh final form | fixed, merged 17 Dec 2026 via PR 14, released in 1.1.0 on 18 Dec 2026 |
+| [19](19-lam-zwj-alef-ligature.md) | soimy/arabic-persian-reshaper v1.0.1 | a ZWJ between lam and alef falls through the ligature branch | fixed, merged 17 Dec 2026 via PR 14, released in 1.1.0 on 18 Dec 2026 |
 | [20](20-tathabbut-api-reads-a-different-text.md) | FekyBaz/Tathabbut, `backend/src/tathabbut_api/classifier.py` | the API allows the phrase the extension hides, because it reads a different text | fixed, merged 18 Dec 2026 via PR 24 |
 | [21](21-tathabbut-congratulation-hidden.md) | FekyBaz/Tathabbut, `extension/src/policy.ts` | congratulating someone is hidden as severe profanity | fixed, merged 18 Dec 2026 via PR 25 |
 
