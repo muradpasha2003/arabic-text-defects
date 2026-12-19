@@ -33,8 +33,9 @@ A trailing ZWJ behaves the same way: 0628 200D comes back FE8F 200D instead of F
 
 ## Release
 
-The fix is on `main`. npm still serves 1.0.1, published in January 2020, so anyone installing the
-package today still gets the old output until the maintainer cuts a release.
+The fix is on `main` and in `arabic-persian-reshaper` 1.1.0, published to npm on 18 December 2026.
+Anyone installing the package now gets the corrected output; 1.0.1, published in January 2020, was
+the last release before it.
 
 ---
 
@@ -46,6 +47,6 @@ package today still gets the old output until the maintainer cuts a release.
 
 **الإصلاح** الـZWJ يبقى ليه مدخل في الجدول، والحروف حواليه تاخد أشكالها المتصلة وهو يفضل في المخرجات.
 
-**الحالة** اتصلّح واتدمج ١٧ ديسمبر عبر PR ١٤ (merge commit 0631a3ec).
+**الحالة** اتصلّح واتدمج ١٧ ديسمبر عبر PR ١٤ (merge commit 0631a3ec)، واتنشر في 1.1.0 يوم ١٨ ديسمبر ٢٠٢٦.
 
 **الإصدار** الإصلاح على `main` بس. npm لسه بيقدّم 1.0.1 (من يناير ٢٠٢٠)، فأي حد بيثبّت الباكدج النهاردة لسه بياخد السلوك القديم لحد ما المشرف ينزّل إصدار جديد.
