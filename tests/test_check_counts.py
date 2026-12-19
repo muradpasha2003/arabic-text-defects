@@ -11,6 +11,7 @@ Run: python3 -m unittest discover -s tests -v
 import importlib.util
 import io
 import os
+import re
 import shutil
 import sys
 import tempfile
@@ -50,12 +51,27 @@ class Counts(unittest.TestCase):
             sys.argv = old
         return code, out.getvalue()
 
-    def stale(self):
+    def current_arabic(self):
+        """The Arabic count sentence as the log currently writes it.
+
+        Read from the page instead of hardcoding it: a hardcoded sentence makes every new entry
+        turn CI red for a reason that has nothing to do with the entry.
+        """
         with open(self.page, encoding="utf-8") as f:
             s = f.read()
-        s = s.replace("20 عيب. 19 منهم", "19 عيب. 18 منهم", 1)
+        match = re.search(r"\d+ عيب\. \d+ منهم", s)
+        self.assertIsNotNone(match, "the Arabic count sentence is missing from index.html")
+        return match.group(0)
+
+    def stale(self):
+        current = self.current_arabic()
+        total = int(current.split(" ")[0])
+        with open(self.page, encoding="utf-8") as f:
+            s = f.read()
+        s = s.replace(current, current.replace(str(total), str(total - 1), 1), 1)
         with open(self.page, "w", encoding="utf-8") as f:
             f.write(s)
+        return current
 
     def test_a_correct_log_passes(self):
         code, out = self.run_check(os.path.join(ROOT, "check.py"), [])
@@ -73,7 +89,7 @@ class Counts(unittest.TestCase):
         code, out = self.run_check(os.path.join(ROOT, "check.py"), [])
         self.assertEqual(code, 0, out)
         with open(self.page, encoding="utf-8") as f:
-            self.assertIn("20 عيب. 19 منهم", f.read())
+            self.assertIn(self.current_arabic(), f.read())
 
 
 if __name__ == "__main__":
