@@ -32,8 +32,8 @@ code{background:#f0f1f2;padding:.1em .35em;border-radius:3px;font-size:.92em}
 <h1>Arabic text defects</h1>
 <p class="lede">A log of defects found in Arabic text handling. Each entry has the symptom in a
 sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report with
-its current state. 21 defects. 20 were reported upstream: 10 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 2 still open. Entries not filed upstream were reproduced directly in the code.</p>
-<p class="ar">21 عيب. 20 منهم مبلَّغ عنهم upstream: 10 مدمجين، و3 اتقفلوا كتكرار، و1 اتقفل بعد ما المشرف حكم إن الكود صح، و4 اترجعوا ١٦ ديسمبر، و2 لسه مفتوحين. والمدخلات اللي مش مبلَّغ عنها upstream اتعملها إعادة إنتاج مباشرة في الكود.</p>
+its current state. 22 defects. 21 were reported upstream: 11 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 2 still open. Entries not filed upstream were reproduced directly in the code.</p>
+<p class="ar">22 عيب. 21 منهم مبلَّغ عنهم upstream: 11 مدمجين، و3 اتقفلوا كتكرار، و1 اتقفل بعد ما المشرف حكم إن الكود صح، و4 اترجعوا ١٦ ديسمبر، و2 لسه مفتوحين. والمدخلات اللي مش مبلَّغ عنها upstream اتعملها إعادة إنتاج مباشرة في الكود.</p>
 
 <table>
 <thead><tr><th>#</th><th>Project</th><th>Defect</th><th>State</th></tr></thead>
@@ -58,7 +58,7 @@ its current state. 21 defects. 20 were reported upstream: 10 merged, 3 closed as
 <tr><td class="n">18</td><td>soimy/arabic-persian-reshaper v1.0.1</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/18-farsi-yeh-arabic-shaper.md">Farsi yeh is shaped to the Arabic yeh final form</a></td><td class="s">fixed, merged 17 Dec 2026 via PR 14, released in 1.1.0 on 18 Dec 2026</td></tr>
 <tr><td class="n">19</td><td>soimy/arabic-persian-reshaper v1.0.1</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/19-lam-zwj-alef-ligature.md">a ZWJ between lam and alef falls through the ligature branch</a></td><td class="s">fixed, merged 17 Dec 2026 via PR 14, released in 1.1.0 on 18 Dec 2026</td></tr>
 <tr><td class="n">20</td><td>FekyBaz/Tathabbut, backend/src/tathabbut_api/classifier.py</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/20-tathabbut-api-reads-a-different-text.md">the API allows the phrase the extension hides, because it reads a different text</a></td><td class="s">fixed, merged 18 Dec 2026 via PR 24</td></tr>
-<tr><td class="n">21</td><td>FekyBaz/Tathabbut, extension/src/policy.ts</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/21-tathabbut-congratulation-hidden.md">congratulating someone is hidden as severe profanity</a></td><td class="s">fixed, merged 18 Dec 2026 via PR 25</td></tr>
+<tr><td class="n">21</td><td>FekyBaz/Tathabbut, extension/src/policy.ts</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/21-tathabbut-congratulation-hidden.md">congratulating someone is hidden as severe profanity</a></td><td class="s">fixed, merged 18 Dec 2026 via PR 25</td></tr><tr><td class="n">22</td><td>soimy/arabic-persian-reshaper v1.1.0</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/22-alef-wasla-missing-from-table.md">U+0671 ALEF WASLA is missing from the table, so it is left unshaped and the letter before it loses its initial form</a></td><td class="s">fixed, merged 20 Dec 2026 via PR 16, released in 1.1.1 on 20 Dec 2026</td></tr>
 </tbody>
 </table>
 
