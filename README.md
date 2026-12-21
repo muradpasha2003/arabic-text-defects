@@ -4,7 +4,7 @@ A log of defects found in Arabic text handling, one file per defect. Every entry
 in a sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report
 with its current state.
 
-22 defects. 21 were reported upstream: 11 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 2 still open. Entries not filed upstream were reproduced directly in the code. Nothing here is described as fixed until the maintainer's own repository says so, and an
+23 defects. 22 were reported upstream: 12 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 2 still open. Entries not filed upstream were reproduced directly in the code. Nothing here is described as fixed until the maintainer's own repository says so, and an
 open pull request is written as open.
 
 | # | Project | Defect | State |
@@ -30,6 +30,7 @@ open pull request is written as open.
 | [19](19-lam-zwj-alef-ligature.md) | soimy/arabic-persian-reshaper v1.0.1 | a ZWJ between lam and alef falls through the ligature branch | fixed, merged 17 Dec 2026 via PR 14, released in 1.1.0 on 18 Dec 2026 |
 | [20](20-tathabbut-api-reads-a-different-text.md) | FekyBaz/Tathabbut, `backend/src/tathabbut_api/classifier.py` | the API allows the phrase the extension hides, because it reads a different text | fixed, merged 18 Dec 2026 via PR 24 |
 | [21](21-tathabbut-congratulation-hidden.md) | FekyBaz/Tathabbut, `extension/src/policy.ts` | congratulating someone is hidden as severe profanity | fixed, merged 18 Dec 2026 via PR 25 |
+| [23](23-tathabbut-punctuation-boundary.md) | FekyBaz/Tathabbut, `extension/src/policy.ts` | a one-word comment with an Arabic semicolon passes while the word alone hides | fixed, merged 21 Dec 2026 via PR 31 |
 | [22](22-alef-wasla-missing-from-table.md) | soimy/arabic-persian-reshaper v1.1.0 | U+0671 ALEF WASLA is missing from the table, so it is left unshaped and the letter before it loses its initial form | fixed, merged 20 Dec 2026 via PR 16, released in 1.1.1 on 20 Dec 2026 |
 
 ## How to read an entry
