@@ -32,8 +32,8 @@ code{background:#f0f1f2;padding:.1em .35em;border-radius:3px;font-size:.92em}
 <h1>Arabic text defects</h1>
 <p class="lede">A log of defects found in Arabic text handling. Each entry has the symptom in a
 sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report with
-its current state. 24 defects. 23 were reported upstream: 12 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 3 still open. Entries not filed upstream were reproduced directly in the code.</p>
-<p class="ar">24 عيب. 23 منهم مبلَّغ عنهم upstream: 12 مدمجين، و3 اتقفلوا كتكرار، و1 اتقفل بعد ما المشرف حكم إن الكود صح، و4 اترجعوا ١٦ ديسمبر، و3 لسه مفتوحين. والمدخلات اللي مش مبلَّغ عنها upstream اتعملها إعادة إنتاج مباشرة في الكود.</p>
+its current state. 25 defects. 24 were reported upstream: 13 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 3 still open. Entries not filed upstream were reproduced directly in the code.</p>
+<p class="ar">25 عيب. 24 منهم مبلَّغ عنهم upstream: 13 مدمجين، و3 اتقفلوا كتكرار، و1 اتقفل بعد ما المشرف حكم إن الكود صح، و4 اترجعوا ١٦ ديسمبر، و3 لسه مفتوحين. والمدخلات اللي مش مبلَّغ عنها upstream اتعملها إعادة إنتاج مباشرة في الكود.</p>
 
 <table>
 <thead><tr><th>#</th><th>Project</th><th>Defect</th><th>State</th></tr></thead>
@@ -62,6 +62,7 @@ its current state. 24 defects. 23 were reported upstream: 12 merged, 3 closed as
 <tr><td class="n">22</td><td>soimy/arabic-persian-reshaper v1.1.0</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/22-alef-wasla-missing-from-table.md">U+0671 ALEF WASLA is missing from the table, so it is left unshaped and the letter before it loses its initial form</a></td><td class="s">fixed, merged 20 Dec 2026 via PR 16, released in 1.1.1 on 20 Dec 2026</td></tr>
 <tr><td class="n">23</td><td>FekyBaz/Tathabbut, extension/src/policy.ts</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/23-tathabbut-punctuation-boundary.md">a one-word comment with an Arabic semicolon passes while the word alone hides</a></td><td class="s">fixed, merged 21 Dec 2026 via PR 31</td></tr>
 <tr><td class="n">24</td><td>soimy/arabic-persian-reshaper v1.1.1, shaper.js</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/24-heh-with-yeh-above-missing.md">U+06C0 HEH WITH YEH ABOVE is missing from the table, so the letter before it loses its joined form</a></td><td class="s">open 21 Dec 2026</td></tr>
+<tr><td class="n">25</td><td>FekyBaz/Tathabbut, extension/src/egyptian-arabic-abuse.ts</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/25-tathabbut-targetless-phrase-rules.md">three phrase rules of ours hid ordinary sports commentary</a></td><td class="s">fixed, merged 21 Dec 2026 via PR 32</td></tr>
 </tbody>
 </table>
 
