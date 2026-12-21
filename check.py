@@ -89,6 +89,10 @@ def main():
             problems.append(f"entry {e['num']} ({e['file']}): the index row says {row['state']!r}, which reads as {classify(row['state'])}, "
                             f"but the entry's own State line says {e['state']!r}, which reads as {e['kind']}. "
                             f"Open both and make them say what the pull request or issue actually is.")
+    html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    order = [int(n) for n in re.findall(r'<td class="n">(\d+)</td>', html)]
+    if order != sorted(order):
+        problems.append(f"index.html: the rows are out of order: {order}. The log is numbered, so the table has to read 01, 02, 03 ... in that order.")
     for num in idx:
         if num not in {e['num'] for e in es}:
             problems.append(f"index row {num} has no entry file")
