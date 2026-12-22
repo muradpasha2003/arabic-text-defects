@@ -4,7 +4,7 @@ A log of defects found in Arabic text handling, one file per defect. Every entry
 in a sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report
 with its current state.
 
-25 defects. 24 were reported upstream: 13 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 3 still open. Entries not filed upstream were reproduced directly in the code. Nothing here is described as fixed until the maintainer's own repository says so, and an
+26 defects. 25 were reported upstream: 14 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 3 still open. Entries not filed upstream were reproduced directly in the code. Nothing here is described as fixed until the maintainer's own repository says so, and an
 open pull request is written as open.
 
 | # | Project | Defect | State |
@@ -34,6 +34,7 @@ open pull request is written as open.
 | [24](24-heh-with-yeh-above-missing.md) | soimy/arabic-persian-reshaper v1.1.1 | U+06C0 HEH WITH YEH ABOVE is missing from the table, so the letter before it loses its joined form | open 21 Dec 2026 |
 | [25](25-tathabbut-targetless-phrase-rules.md) | FekyBaz/Tathabbut, `extension/src/egyptian-arabic-abuse.ts` | three phrase rules of ours hid ordinary sports commentary | fixed, merged 21 Dec 2026 via PR 32 |
 | [22](22-alef-wasla-missing-from-table.md) | soimy/arabic-persian-reshaper v1.1.0 | U+0671 ALEF WASLA is missing from the table, so it is left unshaped and the letter before it loses its initial form | fixed, merged 20 Dec 2026 via PR 16, released in 1.1.1 on 20 Dec 2026 |
+| [26](26-tathabbut-group-vocative-as-name.md) | FekyBaz/Tathabbut, `extension/src/egyptian-arabic-abuse.ts` | a crowd word after «يا» was read as the name of the person insulted | fixed, merged 22 Dec 2026 via PR 37 |
 
 ## How to read an entry
 
