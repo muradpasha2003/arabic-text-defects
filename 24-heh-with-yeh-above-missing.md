@@ -1,9 +1,11 @@
 # 24 — arabic-persian-reshaper: U+06C0 HEH WITH YEH ABOVE is missing from the table, so it and the letter before it are drawn wrong
 
 **Project** soimy/arabic-persian-reshaper v1.1.1
-**State** open 21 Dec 2026: reported upstream as issue 17, waiting on a maintainer
+**State** fixed, merged 22 Dec 2026 via PR 18, merge commit 4b26337. Not in a release yet: npm and the
+GitHub release are still 1.1.1 from 20 Dec.
 
-- [Issue 17](https://github.com/soimy/arabic-persian-reshaper/issues/17) — the reproduction and the one-row fix
+- [Issue 17](https://github.com/soimy/arabic-persian-reshaper/issues/17) — the reproduction and the one-row fix, closed as completed 22 Dec 2026
+- [Pull request 18](https://github.com/soimy/arabic-persian-reshaper/pull/18) — the fix, merged 22 Dec 2026
 
 ## Symptom
 
@@ -40,8 +42,12 @@ form `FEEA` instead of its medial form `FEEC`.
 
 One row in the shared table, `[0x06C0, 0xFBA4, 0xFBA5], // Heh with yeh above`, plus the matching line
 in `charset.arabic.txt` and a test covering both shapers and the round trip, which is the shape the
-maintainer used for entry 22 in pull request 16. Proposed in [issue 17](https://github.com/soimy/arabic-persian-reshaper/issues/17);
-not written by the maintainer yet.
+maintainer used for entry 22 in pull request 16. Proposed in [issue 17](https://github.com/soimy/arabic-persian-reshaper/issues/17)
+and merged as [pull request 18](https://github.com/soimy/arabic-persian-reshaper/pull/18) on 22 Dec 2026: 3 files,
++11, merge commit `4b26337`. Issue 17 closed as completed at the same minute.
+
+Merged is not shipped: the last npm version is 1.1.1 (20 Dec) and the last GitHub release is v1.1.1,
+so 1.1.1 still returns `06C0` for `convertArabic('\u06C0')`.
 
 ## Scope
 
@@ -66,8 +72,8 @@ only disagreements left. This is the one of the three that is Persian.
 
 **السبب** الحرف مش موجود في جدول `letters` في `shaper.js`، نفس عيب المدخل ٢٢ بحرف واحد فرق. الحرف غير المعروف بيعدي زي ما هو، لكن قرار الوصل بيعتمد على إن الحرف اللي بعده له شكل نهائي، فالحرف المجهول بيكسر شكل اللي قبله كمان.
 
-**الإصلاح** سطر واحد `[0x06C0, 0xFBA4, 0xFBA5]` في الجدول المشترك، مع سطر في `charset.arabic.txt` وتست بيغطي الشيبيرين والـround trip، بنفس شكل PR ١٦. مقترح في issue ١٧ ولسه المشرف ما كتبهوش.
+**الإصلاح** سطر واحد `[0x06C0, 0xFBA4, 0xFBA5]` في الجدول المشترك، مع سطر في `charset.arabic.txt` وتست بيغطي الشيبيرين والـround trip، بنفس شكل PR ١٦. مقترح في issue ١٧ واتدمج في PR ١٨ يوم ٢٢ ديسمبر ٢٠٢٦ (٣ ملفات، +١١، merge commit `4b26337`)، والإيشو ١٧ اتقفل completed في نفس الدقيقة. بس **المدمج مش المنشور**: آخر نسخة على npm هي ١.١.١ من ٢٠ ديسمبر، وآخر release على GitHub برضه v1.1.1، يعني ١.١.١ لسه بترجّع `06C0`.
 
 **المدى** نفس الاختبار لقى حرفين كمان مش موجودين في الجدول: `06C1` و`06D2`، وهما أوردو مش فارسي، فالإيشو بيسميهم وبيسيب قرار ضمهم للمشرف.
 
-**الحالة** مفتوح، متبلّغ عنه في ٢١ ديسمبر ٢٠٢٦ في issue ١٧، ومستني المشرف.
+**الحالة** اتصلّح واتدمج ٢٢ ديسمبر ٢٠٢٦ عبر PR ١٨ (merge commit `4b26337`)، ولسه مش نازل في نسخة.
