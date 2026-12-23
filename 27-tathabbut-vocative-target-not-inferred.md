@@ -1,9 +1,10 @@
 # 27 — Tathabbut: the word after «يا» was still a target, because the list only held nine
 
 **Project** FekyBaz/Tathabbut, `extension/src/egyptian-arabic-abuse.ts`
-**State** open 23 Dec 2026, PR 38
+**State** fixed, merged 23 Dec 2026 via PR 38
 
-- [Pull request 38](https://github.com/FekyBaz/Tathabbut/pull/38) — open
+- [Pull request 38](https://github.com/FekyBaz/Tathabbut/pull/38) — merged 23 Dec 2026
+- Merge commit [`66bb156`](https://github.com/FekyBaz/Tathabbut/commit/66bb1565693c94a7bd457683293c64acdac4ecf0)
 
 ## Symptom
 
@@ -96,4 +97,4 @@ rather than in a list; the check itself would make the next one answer it before
 
 **التكلفة** «غبي يا حسن» لوحده بقى ALLOW، وده متسجل في تست بيقول السبب.
 
-**الحالة** مفتوح 23 Dec 2026 عبر PR 38.
+**الحالة** اتصلح وPR 38 اتدمج 23 Dec 2026؛ كوميت الدمج `66bb156`.
