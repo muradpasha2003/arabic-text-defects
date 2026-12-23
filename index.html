@@ -32,8 +32,8 @@ code{background:#f0f1f2;padding:.1em .35em;border-radius:3px;font-size:.92em}
 <h1>Arabic text defects</h1>
 <p class="lede">A log of defects found in Arabic text handling. Each entry has the symptom in a
 sentence, the smallest case anyone can run, the root cause, the fix, and the upstream report with
-its current state. 27 defects. 26 were reported upstream: 15 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 3 still open. Entries not filed upstream were reproduced directly in the code.</p>
-<p class="ar">27 عيب. 26 منهم مبلَّغ عنهم upstream: 15 مدمجين، و3 اتقفلوا كتكرار، و1 اتقفل بعد ما المشرف حكم إن الكود صح، و4 اترجعوا ١٦ ديسمبر، و3 لسه مفتوحين. والمدخلات اللي مش مبلَّغ عنها upstream اتعملها إعادة إنتاج مباشرة في الكود.</p>
+its current state. 27 defects. 26 were reported upstream: 16 merged, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn on 16 December, and 2 still open. Entries not filed upstream were reproduced directly in the code.</p>
+<p class="ar">27 عيب. 26 منهم مبلَّغ عنهم upstream: 16 مدمجين، و3 اتقفلوا كتكرار، و1 اتقفل بعد ما المشرف حكم إن الكود صح، و4 اترجعوا ١٦ ديسمبر، و2 لسه مفتوحين. والمدخلات اللي مش مبلَّغ عنها upstream اتعملها إعادة إنتاج مباشرة في الكود.</p>
 
 <table>
 <thead><tr><th>#</th><th>Project</th><th>Defect</th><th>State</th></tr></thead>
@@ -64,7 +64,7 @@ its current state. 27 defects. 26 were reported upstream: 15 merged, 3 closed as
 <tr><td class="n">24</td><td>soimy/arabic-persian-reshaper v1.1.1, shaper.js</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/24-heh-with-yeh-above-missing.md">U+06C0 HEH WITH YEH ABOVE is missing from the table, so the letter before it loses its joined form</a></td><td class="s">fixed, merged 22 Dec 2026 via PR 18</td></tr>
 <tr><td class="n">25</td><td>FekyBaz/Tathabbut, extension/src/egyptian-arabic-abuse.ts</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/25-tathabbut-targetless-phrase-rules.md">three phrase rules of ours hid ordinary sports commentary</a></td><td class="s">fixed, merged 21 Dec 2026 via PR 32</td></tr>
 <tr><td class="n">26</td><td>FekyBaz/Tathabbut, extension/src/egyptian-arabic-abuse.ts</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/26-tathabbut-group-vocative-as-name.md">a crowd word after «يا» was read as the name of the person insulted</a></td><td class="s">fixed, merged 22 Dec 2026 via PR 37</td></tr>
-<tr><td class="n">27</td><td>FekyBaz/Tathabbut, extension/src/egyptian-arabic-abuse.ts</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/27-tathabbut-vocative-target-not-inferred.md">the word after «يا» was still a target, because the list only held nine</a></td><td class="s">open 23 Dec 2026 via PR 38</td></tr>
+<tr><td class="n">27</td><td>FekyBaz/Tathabbut, extension/src/egyptian-arabic-abuse.ts</td><td><a href="https://github.com/muradpasha2003/arabic-text-defects/blob/main/27-tathabbut-vocative-target-not-inferred.md">the word after «يا» was still a target, because the list only held nine</a></td><td class="s">fixed, merged 23 Dec 2026 via PR 38</td></tr>
 </tbody>
 </table>
 
