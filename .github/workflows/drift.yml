@@ -1,0 +1,35 @@
+name: upstream drift
+
+# The log says what upstream did. This checks that against the GitHub API and writes the entries
+# that disagree into one issue. It never edits the entries: the issue is a list for a person to act
+# on, because a tool that rewrites the page underneath someone is worse than the chore it removes.
+#
+# The issue is only written on the scheduled run and on manual dispatch. A pull request runs the
+# same check without write access to issues, so the check itself is visible on every PR.
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  pull_request:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  entries-agree-with-upstream:
+    name: entries agree with upstream
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test the checker
+        run: python3 -m unittest discover -s tests -v
+      - name: Check every entry against the upstream it points at
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPORT_ISSUE: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && '1' || '' }}
+        run: python3 check_upstream.py ${REPORT_ISSUE:+--issue}
