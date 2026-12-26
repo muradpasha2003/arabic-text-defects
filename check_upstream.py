@@ -32,7 +32,7 @@ import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SELF = "muradpasha2003/arabic-text-defects"
+SELF = "divan-eg/arabic-text-defects"
 ISSUE_TITLE = "the log is behind upstream"
 
 LINK = re.compile(r"https://github\.com/([\w.-]+)/([\w.-]+)/(pull|issues)/(\d+)")
